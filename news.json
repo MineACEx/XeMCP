@@ -1,0 +1,326 @@
+[
+  {
+    "id": "n-100",
+    "tag": "更新",
+    "tagKey": "update",
+    "title": "XeMCP 1.0.0 正式发布",
+    "summary": "新增云端配置同步、控制端配对、签名校验与代码/资源混淆加固，并优化人机验证滑块与多语言体验。",
+    "body": "本次 1.0.0 更新：\n\n· 云端同步：审批策略与沙箱等权限配置跟随账号同步到云端\n· 控制端配对：新控制端首次控制需在本机允许或拒绝，可在「我的设备」中解除\n· 安全加固：APK 签名校验、R8 代码混淆、资源混淆与 Rust 危险命令拦截\n· 人机验证：滑块轨道与滑块位置对齐，轨道内滑到末端即可完成\n· 设备与账号：内置 1400+ 机型渲染图，每个账号最多绑定 5 台设备\n\n感谢使用 XeMCP。",
+    "publishedAt": 1798340000,
+    "pinned": true,
+    "locales": {
+      "en": {
+        "tag": "Update",
+        "title": "XeMCP 1.0.0 released",
+        "summary": "Adds cloud config sync, controller pairing, signature checks and code/resource obfuscation, plus a fixed human-check slider and language polish.",
+        "body": "What's new in 1.0.0:\n\n· Cloud sync: approval policies and sandbox/permission settings follow your account\n· Controller pairing: new controllers must be allowed or denied on the phone first; unpair in My device\n· Hardening: APK signature verification, R8 code obfuscation, resource obfuscation and Rust dangerous-command guard\n· Human check: track and thumb are aligned; sliding to the track end completes it\n· Devices & account: 1400+ device renders built in; up to 5 bound devices per account\n\nThanks for using XeMCP."
+      },
+      "zh_CN": {
+        "tag": "更新",
+        "title": "XeMCP 1.0.0 正式发布",
+        "summary": "新增云端配置同步、控制端配对、签名校验与代码/资源混淆加固，并优化人机验证滑块与多语言体验。",
+        "body": "本次 1.0.0 更新：\n\n· 云端同步：审批策略与沙箱等权限配置跟随账号同步到云端\n· 控制端配对：新控制端首次控制需在本机允许或拒绝，可在「我的设备」中解除\n· 安全加固：APK 签名校验、R8 代码混淆、资源混淆与 Rust 危险命令拦截\n· 人机验证：滑块轨道与滑块位置对齐，轨道内滑到末端即可完成\n· 设备与账号：内置 1400+ 机型渲染图，每个账号最多绑定 5 台设备\n\n感谢使用 XeMCP。"
+      },
+      "zh_TW": {
+        "tag": "更新",
+        "title": "XeMCP 1.0.0 正式發布",
+        "summary": "新增雲端設定同步、控制端配對、簽章校驗與程式碼/資源混淆加固，並最佳化人機驗證滑桿與多語言體驗。",
+        "body": "本次 1.0.0 更新：\n\n· 雲端同步：審批策略與沙箱等權限設定跟隨帳號同步到雲端\n· 控制端配對：新控制端首次控制需在本機允許或拒絕，可在「我的裝置」中解除\n· 安全加固：APK 簽章校驗、R8 程式碼混淆、資源混淆與 Rust 危險指令攔截\n· 人機驗證：滑桿軌道與滑塊位置對齊，軌道內滑到末端即可完成\n· 裝置與帳號：內建 1400+ 機型渲染圖，每個帳號最多綁定 5 台裝置\n\n感謝使用 XeMCP。"
+      },
+      "ja": {
+        "tag": "更新",
+        "title": "XeMCP 1.0.0 リリース",
+        "summary": "クラウド設定同期、コントローラー配対、署名検証とコード/リソース難読化、スライダー修正と多言語改善を追加しました。",
+        "body": "1.0.0 の更新：\n\n· クラウド同期：承認ポリシーやサンドボックス設定をアカウントに同期\n· コントローラー配対：初回制御時に端末で許可/拒否、「マイデバイス」で解除可能\n· セキュリティ強化：APK 署名検証、R8 難読化、リソース難読化、Rust による危険コマンド遮断\n· 人間確認：スライダーのトラックとつまみを整列、トラック内で最後までスライドすれば完了\n· 端末とアカウント：1400 種以上の端末画像を内蔵、1 アカウント最大 5 台\n\nXeMCP をご利用いただきありがとうございます。"
+      },
+      "ko": {
+        "tag": "업데이트",
+        "title": "XeMCP 1.0.0 정식 출시",
+        "summary": "클라우드 설정 동기화, 컨트롤러 페어링, 서명 검증과 코드/리소스 난독화, 슬라이더 수정 및 다국어 개선을 추가했습니다.",
+        "body": "1.0.0 업데이트:\n\n· 클라우드 동기화: 승인 정책과 샌드박스 등 권한 설정을 계정에 동기화\n· 컨트롤러 페어링: 새 컨트롤러의 첫 제어 전에 폰에서 허용/거부, 내 기기에서 해제 가능\n· 보안 강화: APK 서명 검증, R8 난독화, 리소스 난독화, Rust 위험 명령 차단\n· 사람 확인: 트랙과 썸이 정렬되며 트랙 끝까지 밀면 완료\n· 기기 및 계정: 1400개 이상 기기 이미지 내장, 계정당 최대 5대 기기\n\nXeMCP를 사용해 주셔서 감사합니다."
+      },
+      "es": {
+        "tag": "Actualización",
+        "title": "XeMCP 1.0.0 disponible",
+        "summary": "Añade sincronización de configuración en la nube, emparejamiento de controladores, verificación de firma y ofuscación, y un deslizador de verificación corregido.",
+        "body": "Novedades de 1.0.0:\n\n· Sincronización: políticas de aprobación y ajustes de sandbox/permissions siguen tu cuenta\n· Emparejamiento: el nuevo controlador debe ser permitido o rechazado en el teléfono; desempareja en Mi dispositivo\n· Seguridad: verificación de firma APK, ofuscación R8, ofuscación de recursos y bloqueo de comandos peligrosos en Rust\n· Verificación humana: pista y control alineados; desliza hasta el final de la pista para completar\n· Dispositivos y cuenta: más de 1400 imágenes de dispositivos; hasta 5 dispositivos por cuenta\n\nGracias por usar XeMCP."
+      },
+      "fr": {
+        "tag": "Mise à jour",
+        "title": "XeMCP 1.0.0 est disponible",
+        "summary": "Ajoute la synchronisation cloud des réglages, l’appairage des contrôleurs, la vérification de signature et l’obfuscation, plus un curseur de vérification corrigé.",
+        "body": "Nouveautés 1.0.0 :\n\n· Synchronisation : politiques d’approbation et réglages sandbox/permissions suivent votre compte\n· Appairage : un nouveau contrôleur doit être autorisé ou refusé sur le téléphone ; désappairez dans Mon appareil\n· Sécurité : vérification de signature APK, obfuscation R8, obfuscation des ressources et blocage des commandes dangereuses en Rust\n· Vérification humaine : piste et curseur alignés ; glissez jusqu’au bout de la piste pour valider\n· Appareils et compte : plus de 1400 rendus d’appareils ; jusqu’à 5 appareils par compte\n\nMerci d’utiliser XeMCP."
+      },
+      "de": {
+        "tag": "Update",
+        "title": "XeMCP 1.0.0 veröffentlicht",
+        "summary": "Fügt Cloud-Synchronisierung der Einstellungen, Controller-Kopplung, Signaturprüfung und Code-/Ressourcen-Obfuskierung sowie einen korrigierten Schieber hinzu.",
+        "body": "Neu in 1.0.0:\n\n· Cloud-Sync: Genehmigungsrichtlinien und Sandbox-/Berechtigungseinstellungen folgen Ihrem Konto\n· Controller-Kopplung: neue Controller müssen am Telefon erlaubt oder abgelehnt werden; entkoppeln unter Mein Gerät\n· Härtung: APK-Signaturprüfung, R8-Obfuskierung, Ressourcen-Obfuskierung und Rust-Schutz vor gefährlichen Befehlen\n· Verifizierung: Spur und Schieber sind ausgerichtet; bis zum Spurende schieben genügt\n· Geräte & Konto: über 1400 Gerätebilder; bis zu 5 Geräte pro Konto\n\nDanke für die Nutzung von XeMCP."
+      },
+      "ru": {
+        "tag": "Обновление",
+        "title": "Вышел XeMCP 1.0.0",
+        "summary": "Добавлены облачная синхронизация настроек, сопряжение контроллеров, проверка подписи и обфускация кода/ресурсов, исправлен ползунок проверки.",
+        "body": "Что нового в 1.0.0:\n\n· Облако: политики подтверждения и настройки песочницы/прав синхронизируются с аккаунтом\n· Сопряжение: новый контроллер нужно разрешить или отклонить на телефоне; отвязать можно в «Моё устройство»\n· Защита: проверка подписи APK, обфускация R8, обфускация ресурсов и блокировка опасных команд в Rust\n· Проверка: дорожка и ползунок выровнены; достаточно провести до конца дорожки\n· Устройства и аккаунт: более 1400 изображений устройств; до 5 устройств на аккаунт\n\nСпасибо за использование XeMCP."
+      },
+      "pt": {
+        "tag": "Atualização",
+        "title": "XeMCP 1.0.0 lançado",
+        "summary": "Adiciona sincronização de configurações na nuvem, pareamento de controladores, verificação de assinatura e ofuscação, e corrige o controle deslizante.",
+        "body": "Novidades da 1.0.0:\n\n· Nuvem: políticas de aprovação e ajustes de sandbox/permissões acompanham sua conta\n· Pareamento: novo controlador precisa ser permitido ou recusado no celular; desemparelhe em Meu dispositivo\n· Segurança: verificação de assinatura APK, ofuscação R8, ofuscação de recursos e bloqueio de comandos perigosos em Rust\n· Verificação humana: trilho e botão alinhados; deslize até o fim do trilho para concluir\n· Dispositivos e conta: mais de 1400 imagens de dispositivos; até 5 dispositivos por conta\n\nObrigado por usar o XeMCP."
+      },
+      "it": {
+        "tag": "Aggiornamento",
+        "title": "Rilasciato XeMCP 1.0.0",
+        "summary": "Aggiunge sincronizzazione cloud delle impostazioni, abbinamento dei controller, verifica della firma e offuscamento, e corregge il cursore di verifica.",
+        "body": "Novità della 1.0.0:\n\n· Cloud: politiche di approvazione e impostazioni sandbox/permessi seguono l’account\n· Abbinamento: il nuovo controller va autorizzato o rifiutato sul telefono; scollega in Il mio dispositivo\n· Sicurezza: verifica firma APK, offuscamento R8, offuscamento risorse e blocco comandi pericolosi in Rust\n· Verifica umana: binario e cursore allineati; scorri fino alla fine del binario per completare\n· Dispositivi e account: oltre 1400 immagini di dispositivi; fino a 5 dispositivi per account\n\nGrazie per usare XeMCP."
+      },
+      "ar": {
+        "tag": "تحديث",
+        "title": "إطلاق XeMCP 1.0.0",
+        "summary": "يضيف مزامنة الإعدادات السحابية واقتران المتحكم والتحقق من التوقيع وتشويش الشيفرة والموارد، ويصلح شريط التحقق.",
+        "body": "الجديد في 1.0.0:\n\n· المزامنة السحابية: سياسات الموافقة وإعدادات الصندوق الرملي والأذونات تتبع حسابك\n· اقتران المتحكم: يجب السماح للمتحكم الجديد أو رفضه على الهاتف؛ يمكن فك الاقتران من جهازي\n· تعزيز الأمان: التحقق من توقيع APK وتشويش R8 وتشويش الموارد وحماية Rust من الأوامر الخطرة\n· التحقق البشري: المسار والمقبض متطابقان؛ اسحب حتى نهاية المسار لإكمال التحقق\n· الأجهزة والحساب: أكثر من 1400 صورة أجهزة؛ حتى 5 أجهزة لكل حساب\n\nشكرًا لاستخدامك XeMCP."
+      },
+      "hi": {
+        "tag": "अपडेट",
+        "title": "XeMCP 1.0.0 जारी",
+        "summary": "क्लाउड सेटिंग्स सिंक, कंट्रोलर पेयरिंग, सिग्नेचर जाँच व कोड/संसाधन ऑब्फस्केशन, और स्लाइडर सुधार जोड़े गए हैं।",
+        "body": "1.0.0 में नया:\n\n· क्लाउड सिंक: स्वीकृति नीतियाँ और सैंडबॉक्स/अनुमति सेटिंग्स खाते के साथ सिंक होती हैं\n· कंट्रोलर पेयरिंग: नए कंट्रोलर को फ़ोन पर पहले अनुमति/अस्वीकार करें; मेरा डिवाइस से अनपेयर करें\n· सुरक्षा: APK सिग्नेचर जाँच, R8 ऑब्फस्केशन, संसाधन ऑब्फस्केशन और Rust खतरनाक कमांड गार्ड\n· मानव जाँच: ट्रैक और थंब संरेखित; ट्रैक के अंत तक स्लाइड करने पर पूर्ण\n· डिवाइस व खाता: 1400+ डिवाइस चित्र; प्रति खाता अधिकतम 5 डिवाइस\n\nXeMCP उपयोग करने के लिए धन्यवाद।"
+      },
+      "id": {
+        "tag": "Pembaruan",
+        "title": "XeMCP 1.0.0 dirilis",
+        "summary": "Menambahkan sinkronisasi pengaturan cloud, pemasangan pengendali, verifikasi tanda tangan dan obfuskasi, serta perbaikan penggeser verifikasi.",
+        "body": "Baru di 1.0.0:\n\n· Sinkron cloud: kebijakan persetujuan dan pengaturan sandbox/izin mengikuti akun Anda\n· Pemasangan: pengendali baru harus diizinkan atau ditolak di ponsel; lepas di Perangkat saya\n· Pengamanan: verifikasi tanda tangan APK, obfuskasi R8, obfuskasi resource, dan blokir perintah berbahaya di Rust\n· Verifikasi manusia: rel dan tombol sejajar; geser hingga ujung rel untuk selesai\n· Perangkat & akun: 1400+ gambar perangkat; maksimal 5 perangkat per akun\n\nTerima kasih telah menggunakan XeMCP."
+      },
+      "tr": {
+        "tag": "Güncelleme",
+        "title": "XeMCP 1.0.0 yayınlandı",
+        "summary": "Bulut ayar senkronizasyonu, denetleyici eşleştirme, imza doğrulama ve kod/kaynak gizleme ile düzeltilmiş doğrulama kaydırıcısı eklendi.",
+        "body": "1.0.0 yenilikleri:\n\n· Bulut senkronizasyonu: onay ilkeleri ve sandbox/izin ayarları hesabınızla eşitlenir\n· Eşleştirme: yeni denetleyici telefonda önce izin verilmeli veya reddedilmeli; Cihazım bölümünden kaldırılabilir\n· Güvenlik: APK imza doğrulama, R8 gizleme, kaynak gizleme ve Rust tehlikeli komut koruması\n· İnsan doğrulaması: ray ve topuz hizalandı; rayın sonuna kaydırmak yeterli\n· Cihaz ve hesap: 1400+ cihaz görseli; hesap başına en fazla 5 cihaz\n\nXeMCP’yi kullandığınız için teşekkürler."
+      },
+      "vi": {
+        "tag": "Cập nhật",
+        "title": "Phát hành XeMCP 1.0.0",
+        "summary": "Bổ sung đồng bộ cấu hình đám mây, ghép nối bộ điều khiển, xác minh chữ ký và làm mờ mã/tài nguyên, sửa thanh trượt xác minh.",
+        "body": "Có gì mới trong 1.0.0:\n\n· Đồng bộ đám mây: chính sách duyệt và cài đặt sandbox/quyền đồng bộ theo tài khoản\n· Ghép nối: bộ điều khiển mới phải được cho phép hoặc từ chối trên điện thoại; hủy ghép trong Thiết bị của tôi\n· Tăng cường bảo mật: xác minh chữ ký APK, làm mờ R8, làm mờ tài nguyên và chặn lệnh nguy hiểm bằng Rust\n· Xác minh con người: rãnh và nút trượt thẳng hàng; trượt đến cuối rãnh là hoàn tất\n· Thiết bị & tài khoản: hơn 1400 ảnh thiết bị; tối đa 5 thiết bị mỗi tài khoản\n\nCảm ơn bạn đã sử dụng XeMCP."
+      }
+    }
+  },
+  {
+    "id": "n-tiers",
+    "tag": "更新",
+    "tagKey": "update",
+    "title": "三档权限已全部接入",
+    "summary": "沙箱运行、Shizuku · ADB 与 ROOT 均为真实能力，按需申请、分级审批。",
+    "body": "权限设置中可查看三档能力的实时检测结果：\n\n· 沙箱运行：仅使用普通应用权限，默认模式\n· Shizuku · ADB：通过 Shizuku 获得 ADB 级能力\n· ROOT：完整设备控制，仅在你明确授权时启用\n\n权限越高，审批越严格。",
+    "publishedAt": 1798260000,
+    "pinned": false,
+    "locales": {
+      "en": {
+        "tag": "Update",
+        "title": "All three privilege tiers are live",
+        "summary": "Sandbox, Shizuku · ADB and ROOT are all real capabilities, requested on demand and approved per level.",
+        "body": "Permissions now shows live status for all three tiers:\n\n· Sandbox: standard app permissions only, the default mode\n· Shizuku · ADB: ADB-level capability through Shizuku\n· ROOT: full device control, enabled only when you explicitly grant it\n\nThe higher the privilege, the stricter the approval."
+      },
+      "zh_CN": {
+        "tag": "更新",
+        "title": "三档权限已全部接入",
+        "summary": "沙箱运行、Shizuku · ADB 与 ROOT 均为真实能力，按需申请、分级审批。",
+        "body": "权限设置中可查看三档能力的实时检测结果：\n\n· 沙箱运行：仅使用普通应用权限，默认模式\n· Shizuku · ADB：通过 Shizuku 获得 ADB 级能力\n· ROOT：完整设备控制，仅在你明确授权时启用\n\n权限越高，审批越严格。"
+      },
+      "zh_TW": {
+        "tag": "更新",
+        "title": "三檔權限已全部接入",
+        "summary": "沙箱執行、Shizuku · ADB 與 ROOT 皆為真實能力，按需申請、分級審批。",
+        "body": "權限設定中可查看三檔能力的即時檢測結果：\n\n· 沙箱執行：僅使用一般應用程式權限，預設模式\n· Shizuku · ADB：透過 Shizuku 取得 ADB 級能力\n· ROOT：完整裝置控制，僅在你明確授權時啟用\n\n權限越高，審批越嚴格。"
+      },
+      "ja": {
+        "tag": "更新",
+        "title": "3 段階の権限がすべて利用可能に",
+        "summary": "サンドボックス、Shizuku · ADB、ROOT はすべて実際の機能で、必要に応じて申請し段階的に承認します。",
+        "body": "権限設定で 3 段階のリアルタイム状態を確認できます。サンドボックスは通常のアプリ権限のみ、Shizuku · ADB は ADB 相当、ROOT は明示的に許可した場合のみ有効になります。"
+      },
+      "ko": {
+        "tag": "업데이트",
+        "title": "세 단계 권한이 모두 연결되었습니다",
+        "summary": "샌드박스, Shizuku · ADB, ROOT는 모두 실제 기능이며 필요할 때 요청하고 단계별로 승인합니다.",
+        "body": "권한 설정에서 세 단계의 실시간 상태를 확인할 수 있습니다. 샌드박스는 일반 앱 권한만 사용하고, Shizuku · ADB는 ADB 수준, ROOT는 명시적으로 허용할 때만 활성화됩니다."
+      },
+      "es": {
+        "tag": "Actualización",
+        "title": "Los tres niveles de privilegios ya están activos",
+        "summary": "Sandbox, Shizuku · ADB y ROOT son capacidades reales, se solicitan bajo demanda y se aprueban por nivel.",
+        "body": "Permisos muestra el estado en tiempo real de los tres niveles: sandbox solo usa permisos normales, Shizuku · ADB ofrece nivel ADB y ROOT solo se activa con tu autorización explícita."
+      },
+      "fr": {
+        "tag": "Mise à jour",
+        "title": "Les trois niveaux de privilèges sont disponibles",
+        "summary": "Bac à sable, Shizuku · ADB et ROOT sont de vraies capacités, demandées à la carte et approuvées par niveau.",
+        "body": "Les autorisations affichent l’état en direct des trois niveaux : bac à sable avec les permissions normales, Shizuku · ADB au niveau ADB, ROOT uniquement après votre autorisation explicite."
+      },
+      "de": {
+        "tag": "Update",
+        "title": "Alle drei Berechtigungsstufen sind aktiv",
+        "summary": "Sandbox, Shizuku · ADB und ROOT sind echte Funktionen, werden bei Bedarf angefragt und stufenweise genehmigt.",
+        "body": "In den Berechtigungen sehen Sie den Live-Status aller drei Stufen: Sandbox nur mit normalen App-Rechten, Shizuku · ADB auf ADB-Niveau, ROOT nur nach ausdrücklicher Freigabe."
+      },
+      "ru": {
+        "tag": "Обновление",
+        "title": "Все три уровня прав подключены",
+        "summary": "Песочница, Shizuku · ADB и ROOT — реальные возможности, запрашиваются по мере необходимости и одобряются по уровню.",
+        "body": "В настройках прав виден статус всех трёх уровней: песочница использует обычные права приложения, Shizuku · ADB даёт уровень ADB, ROOT включается только после явного разрешения."
+      },
+      "pt": {
+        "tag": "Atualização",
+        "title": "Os três níveis de privilégio estão ativos",
+        "summary": "Sandbox, Shizuku · ADB e ROOT são recursos reais, solicitados sob demanda e aprovados por nível.",
+        "body": "Permissões mostra o estado em tempo real dos três níveis: sandbox usa apenas permissões normais, Shizuku · ADB oferece nível ADB e ROOT só é ativado com sua autorização explícita."
+      },
+      "it": {
+        "tag": "Aggiornamento",
+        "title": "Tutti e tre i livelli di privilegi sono attivi",
+        "summary": "Sandbox, Shizuku · ADB e ROOT sono capacità reali, richieste su domanda e approvate per livello.",
+        "body": "Permessi mostra lo stato in tempo reale dei tre livelli: sandbox usa solo i permessi normali, Shizuku · ADB offre il livello ADB, ROOT si attiva solo con la tua autorizzazione esplicita."
+      },
+      "ar": {
+        "tag": "تحديث",
+        "title": "تم تفعيل مستويات الصلاحيات الثلاثة",
+        "summary": "الصندوق الرملي وShizuku · ADB وROOT قدرات حقيقية، تُطلب عند الحاجة وتُعتمد حسب المستوى.",
+        "body": "تعرض الإعدادات حالة المستويات الثلاثة مباشرة: الصندوق الرملي بأذونات التطبيق العادية، وShizuku · ADB بمستوى ADB، وROOT يُفعّل فقط بموافقتك الصريحة."
+      },
+      "hi": {
+        "tag": "अपडेट",
+        "title": "तीनों विशेषाधिकार स्तर सक्रिय हैं",
+        "summary": "सैंडबॉक्स, Shizuku · ADB और ROOT सभी वास्तविक क्षमताएँ हैं, ज़रूरत पर अनुरोध और स्तर-अनुसार स्वीकृति।",
+        "body": "अनुमतियाँ तीनों स्तरों की लाइव स्थिति दिखाती हैं: सैंडबॉक्स केवल सामान्य ऐप अनुमतियाँ, Shizuku · ADB पर ADB स्तर, और ROOT केवल आपकी स्पष्ट स्वीकृति पर सक्रिय।"
+      },
+      "id": {
+        "tag": "Pembaruan",
+        "title": "Ketiga tingkat hak istimewa sudah aktif",
+        "summary": "Sandbox, Shizuku · ADB, dan ROOT adalah kemampuan nyata, diminta sesuai kebutuhan dan disetujui per tingkat.",
+        "body": "Izin menampilkan status langsung ketiga tingkat: sandbox hanya memakai izin aplikasi biasa, Shizuku · ADB memberi tingkat ADB, dan ROOT hanya aktif dengan izin eksplisit Anda."
+      },
+      "tr": {
+        "tag": "Güncelleme",
+        "title": "Üç ayrıcalık düzeyi de etkin",
+        "summary": "Sandbox, Shizuku · ADB ve ROOT gerçek yeteneklerdir; ihtiyaç halinde istenir ve düzeye göre onaylanır.",
+        "body": "İzinler üç düzeyin canlı durumunu gösterir: sandbox yalnızca normal uygulama izinlerini kullanır, Shizuku · ADB ADB düzeyi sunar, ROOT ise yalnızca açık onayınızla etkinleşir."
+      },
+      "vi": {
+        "tag": "Cập nhật",
+        "title": "Cả ba tầng quyền đã hoạt động",
+        "summary": "Sandbox, Shizuku · ADB và ROOT đều là khả năng thật, yêu cầu khi cần và duyệt theo từng tầng.",
+        "body": "Mục Quyền hiển thị trạng thái trực tiếp của ba tầng: sandbox chỉ dùng quyền ứng dụng thường, Shizuku · ADB cấp mức ADB, ROOT chỉ bật khi bạn cho phép rõ ràng."
+      }
+    }
+  },
+  {
+    "id": "n-security",
+    "tag": "安全",
+    "tagKey": "security",
+    "title": "请妥善保管设备令牌",
+    "summary": "设备令牌只在注册时下发一次，切勿分享给第三方或写入公开仓库。",
+    "body": "设备令牌用于证明“这是你的设备”。如怀疑泄露，请在「用户设置」中退出登录后重新注册设备。\n\n所有写入、删除与高危操作都需要你在手机上确认，云端无法绕过。",
+    "publishedAt": 1798240000,
+    "pinned": false,
+    "locales": {
+      "en": {
+        "tag": "Security",
+        "title": "Keep your device token safe",
+        "summary": "The device token is issued only once at registration. Never share it or commit it to public repositories.",
+        "body": "The device token proves that this device is yours. If you suspect a leak, log out in User settings and register the device again.\n\nAll write, delete and high-risk actions require confirmation on your phone; the cloud cannot bypass it."
+      },
+      "zh_CN": {
+        "tag": "安全",
+        "title": "请妥善保管设备令牌",
+        "summary": "设备令牌只在注册时下发一次，切勿分享给第三方或写入公开仓库。",
+        "body": "设备令牌用于证明“这是你的设备”。如怀疑泄露，请在「用户设置」中退出登录后重新注册设备。\n\n所有写入、删除与高危操作都需要你在手机上确认，云端无法绕过。"
+      },
+      "zh_TW": {
+        "tag": "安全",
+        "title": "請妥善保管裝置令牌",
+        "summary": "裝置令牌只在註冊時下發一次，切勿分享給第三方或寫入公開儲存庫。",
+        "body": "裝置令牌用於證明「這是你的裝置」。如懷疑洩露，請在「使用者設定」中登出後重新註冊裝置。\n\n所有寫入、刪除與高危操作都需要你在手機上確認，雲端無法繞過。"
+      },
+      "ja": {
+        "tag": "セキュリティ",
+        "title": "デバイストークンを安全に保管してください",
+        "summary": "デバイストークンは登録時に一度だけ発行されます。第三者と共有したり公開リポジトリに書いたりしないでください。",
+        "body": "デバイストークンは「あなたの端末」であることを示します。漏えいが疑われる場合は「ユーザー設定」でログアウトして再登録してください。書き込み・削除・高危険操作はすべてスマホでの確認が必要です。"
+      },
+      "ko": {
+        "tag": "보안",
+        "title": "기기 토큰을 안전하게 보관하세요",
+        "summary": "기기 토큰은 가입 시 한 번만 발급됩니다. 제3자와 공유하거나 공개 저장소에 올리지 마세요.",
+        "body": "기기 토큰은 이 기기가 내 것임을 증명합니다. 유출이 의심되면 사용자 설정에서 로그아웃한 뒤 기기를 다시 등록하세요. 모든 쓰기·삭제·고위험 작업은 휴대폰에서 확인해야 합니다."
+      },
+      "es": {
+        "tag": "Seguridad",
+        "title": "Cuida tu token de dispositivo",
+        "summary": "El token de dispositivo se emite una sola vez al registrarse. No lo compartas ni lo subas a repositorios públicos.",
+        "body": "El token demuestra que este dispositivo es tuyo. Si sospechas una filtración, cierra sesión en Ajustes de usuario y vuelve a registrar el dispositivo. Toda escritura, borrado o acción de alto riesgo requiere confirmación en tu teléfono."
+      },
+      "fr": {
+        "tag": "Sécurité",
+        "title": "Protégez votre jeton d’appareil",
+        "summary": "Le jeton d’appareil n’est émis qu’une fois à l’inscription. Ne le partagez jamais et ne le publiez pas dans un dépôt public.",
+        "body": "Le jeton prouve que cet appareil est le vôtre. En cas de fuite suspectée, déconnectez-vous dans Paramètres utilisateur et réenregistrez l’appareil. Toute écriture, suppression ou action à haut risque exige une confirmation sur votre téléphone."
+      },
+      "de": {
+        "tag": "Sicherheit",
+        "title": "Bewahren Sie Ihr Gerätetoken sicher auf",
+        "summary": "Das Gerätetoken wird nur einmal bei der Registrierung ausgegeben. Teilen Sie es nicht und legen Sie es nicht in öffentlichen Repos ab.",
+        "body": "Das Token belegt, dass dieses Gerät Ihnen gehört. Bei Verdacht auf Leck melden Sie sich in den Benutzereinstellungen ab und registrieren das Gerät erneut. Alle Schreib-, Lösch- und Hochrisiko-Aktionen müssen Sie am Telefon bestätigen."
+      },
+      "ru": {
+        "tag": "Безопасность",
+        "title": "Берегите токен устройства",
+        "summary": "Токен устройства выдаётся только один раз при регистрации. Не передавайте его третьим лицам и не публикуйте в открытых репозиториях.",
+        "body": "Токен подтверждает, что это ваше устройство. При подозрении на утечку выйдите из аккаунта в настройках пользователя и зарегистрируйте устройство заново. Все записи, удаления и особо опасные действия требуют подтверждения на телефоне."
+      },
+      "pt": {
+        "tag": "Segurança",
+        "title": "Guarde bem o token do dispositivo",
+        "summary": "O token do dispositivo é emitido apenas uma vez no cadastro. Nunca o compartilhe nem o coloque em repositórios públicos.",
+        "body": "O token prova que este dispositivo é seu. Se suspeitar de vazamento, saia da conta em Configurações do usuário e registre o dispositivo novamente. Toda gravação, exclusão ou ação de alto risco exige confirmação no celular."
+      },
+      "it": {
+        "tag": "Sicurezza",
+        "title": "Conserva con cura il token del dispositivo",
+        "summary": "Il token del dispositivo viene rilasciato una sola volta alla registrazione. Non condividerlo e non inserirlo in repository pubblici.",
+        "body": "Il token dimostra che questo dispositivo è tuo. Se sospetti una fuga, esci da Impostazioni utente e registra di nuovo il dispositivo. Ogni scrittura, eliminazione o azione ad alto rischio richiede conferma sul telefono."
+      },
+      "ar": {
+        "tag": "الأمان",
+        "title": "احتفظ برمز الجهاز في مكان آمن",
+        "summary": "يُصدر رمز الجهاز مرة واحدة فقط عند التسجيل. لا تشاركه مع الآخرين ولا تضعه في مستودعات عامة.",
+        "body": "رمز الجهاز يثبت أن هذا الجهاز لك. إذا شككت في تسربه فسجّل الخروج من إعدادات المستخدم ثم أعد تسجيل الجهاز. كل عمليات الكتابة أو الحذف أو الإجراءات عالية الخطورة تتطلب تأكيدك على الهاتف."
+      },
+      "hi": {
+        "tag": "सुरक्षा",
+        "title": "डिवाइस टोकन सुरक्षित रखें",
+        "summary": "डिवाइस टोकन केवल पंजीकरण के समय एक बार जारी होता है। इसे किसी से साझा न करें या सार्वजनिक रिपॉज़िटरी में न डालें।",
+        "body": "डिवाइस टोकन साबित करता है कि यह डिवाइस आपका है। लीक का संदेह होने पर उपयोगकर्ता सेटिंग्स में लॉगआउट करके डिवाइस दोबारा पंजीकृत करें। सभी लेखन, हटाने और उच्च-जोखिम कार्यों की पुष्टि फ़ोन पर ज़रूरी है।"
+      },
+      "id": {
+        "tag": "Keamanan",
+        "title": "Jaga token perangkat Anda dengan aman",
+        "summary": "Token perangkat hanya diterbitkan sekali saat pendaftaran. Jangan bagikan ke pihak lain atau tulis di repositori publik.",
+        "body": "Token perangkat membuktikan bahwa perangkat ini milik Anda. Jika mencurigai kebocoran, keluar dari Pengaturan pengguna lalu daftarkan ulang perangkat. Semua operasi tulis, hapus, dan berisiko tinggi wajib dikonfirmasi di ponsel."
+      },
+      "tr": {
+        "tag": "Güvenlik",
+        "title": "Cihaz belirtecinizi güvende tutun",
+        "summary": "Cihaz belirteci yalnızca kayıt sırasında bir kez verilir. Asla paylaşmayın veya herkese açık depoları yazmayın.",
+        "body": "Cihaz belirteci bu cihazın size ait olduğunu kanıtlar. Sızıntıdan şüphelenirseniz Kullanıcı ayarlarından çıkış yapıp cihazı yeniden kaydedin. Tüm yazma, silme ve yüksek riskli işlemler telefonda onay gerektirir."
+      },
+      "vi": {
+        "tag": "Bảo mật",
+        "title": "Hãy giữ an toàn mã thiết bị",
+        "summary": "Mã thiết bị chỉ được cấp một lần khi đăng ký. Đừng chia sẻ cho người khác hoặc đưa lên kho công khai.",
+        "body": "Mã thiết bị chứng minh đây là thiết bị của bạn. Nếu nghi bị lộ, hãy đăng xuất trong Cài đặt người dùng rồi đăng ký lại thiết bị. Mọi thao tác ghi, xóa và rủi ro cao đều cần bạn xác nhận trên điện thoại."
+      }
+    }
+  }
+]
