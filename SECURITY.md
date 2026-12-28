@@ -1,6 +1,6 @@
 # 安全说明 · Security
 
-只连接本人拥有或获准管理的设备。下载时请核对仓库所有者为 **MineACEx**，并使用[官方发布页](https://github.com/MineACEx/XeMCP-Releases/releases/latest)。如遇签名不匹配，请停止安装。
+只连接本人拥有或获准管理的设备。下载时请核对仓库所有者为 **MineACEx**，并使用[官方发布页](https://github.com/MineACEx/XeMCP/releases/latest)。如遇签名不匹配，请停止安装。
 
 如果客户端令牌泄露，请在手机「我的设备 → MCP 连接」中吊销或轮换令牌，检查已配对的控制端和审批记录，再为可信客户端重新配置凭据。
 
@@ -8,7 +8,7 @@
 
 ---
 
-Connect only devices you own or are authorized to manage. Use the [official releases](https://github.com/MineACEx/XeMCP-Releases/releases/latest) published by **MineACEx**. Stop installation if the signing identity does not match.
+Connect only devices you own or are authorized to manage. Use the [official releases](https://github.com/MineACEx/XeMCP/releases/latest) published by **MineACEx**. Stop installation if the signing identity does not match.
 
 If a client token leaks, revoke or rotate it on the phone, review paired controllers and approval history, then reconfigure trusted clients.
 
