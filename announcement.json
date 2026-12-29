@@ -1,22 +1,22 @@
 {
-  "id": 1,
+  "id": 2,
   "enabled": true,
   "locales": {
     "zh_CN": {
-      "title": "XeMCP 服务更新",
-      "body": "临时令牌现已支持 30 秒至 30 分钟的有效期，可与固定令牌同时使用。生成新的临时令牌不会影响固定令牌。\n\n新控制端首次连接时，需要在手机上确认。已授权的控制端可在列表中单独解除。\n\n技能包、软件更新和本公告均支持 GitHub 加速，可在「设置 → 网络设置」中切换。"
+      "title": "XeMCP 直连加速与客户端加固",
+      "body": "默认服务器已切换为 IP 直连加速（HTTP/2 长连接、有效 IP 证书），省去中转隧道跳数与慢 DNS，国内连接更快更稳。\n\n液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。包内已包含 R8/资源/原生混淆、签名校验与 Rust 危险命令拦截。\n\n如需备用线路，可在「网络设置」中切换服务器地址。"
     },
     "zh_TW": {
-      "title": "XeMCP 服務更新",
-      "body": "臨時權杖有效期可設為 30 秒至 30 分鐘，可與固定權杖同時使用。\n\n新控制端首次連線須在手機確認，已授權的控制端可單獨解除。\n\n技能包、軟體更新與公告皆可在「設定 → 網路設定」啟用 GitHub 加速。"
+      "title": "XeMCP 直連加速與用戶端加固",
+      "body": "預設伺服器已切換為 IP 直連加速（HTTP/2 長連線、有效 IP 憑證），省去中繼隧道跳數與慢 DNS。\n\n液態玻璃下「登出」「註銷帳號」膠囊改為透明底色、淺紅文字。包內包含 R8/資源/原生混淆、簽章校驗與 Rust 危險指令攔截。"
     },
     "en": {
-      "title": "XeMCP service updates",
-      "body": "Temporary tokens last from 30 seconds to 30 minutes. Creating one leaves your permanent token active.\n\nApprove a new controller on your phone the first time it connects. You can revoke controllers individually.\n\nGitHub acceleration now covers skill downloads, app updates and announcements. Manage it in Settings → Network settings."
+      "title": "Direct IP acceleration & hardening",
+      "body": "The default server now connects directly over IP with HTTP/2 keep-alive and a valid IP certificate, skipping relay tunnel hops and slow DNS for faster mainland connections.\n\nLiquid-glass logout and delete-account capsules now use a transparent tint with lighter red text. The package includes R8/resource/native obfuscation, signature verification and Rust command guards."
     },
     "ja": {
-      "title": "XeMCP サービス更新",
-      "body": "一時トークンは 30 秒から 30 分まで設定でき、固定トークンと併用できます。\n\n新しいコントローラの初回接続はスマートフォンで承認します。承認は個別に取り消せます。\n\n設定のネットワーク設定からスキル、更新、お知らせの GitHub 高速化を切り替えられます。"
+      "title": "XeMCP IP 直結高速化と防御強化",
+      "body": "既定サーバーが IP 直結（HTTP/2 長接続・正当な IP 証明書）に切り替わり、中継跳数と遅い DNS を省きました。\n\nリキッドグラスの「ログアウト」「アカウント削除」カプセルは透明背景・淡い赤文字になり、難読化・署名検証・危険コマンド防御を搭載しています。"
     }
   }
 }

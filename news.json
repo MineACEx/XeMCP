@@ -1,109 +1,109 @@
 [
   {
-    "id": "n-100",
+    "id": "n-100-direct",
     "tag": "更新",
     "tagKey": "update",
-    "title": "XeMCP 1.0.0 正式发布",
-    "summary": "新增云端配置同步、控制端配对、签名校验与代码/资源混淆加固，并优化人机验证滑块与多语言体验。",
-    "body": "本次 1.0.0 更新：\n\n· 云端同步：审批策略与沙箱等权限配置跟随账号同步到云端\n· 控制端配对：新控制端首次控制需在本机允许或拒绝，可在「我的设备」中解除\n· 安全加固：APK 签名校验、R8 代码混淆、资源混淆与 Rust 危险命令拦截\n· 人机验证：滑块轨道与滑块位置对齐，轨道内滑到末端即可完成\n· 设备与账号：内置 1400+ 机型渲染图，每个账号最多绑定 5 台设备\n\n感谢使用 XeMCP。",
-    "publishedAt": 1798340000,
+    "title": "XeMCP 1.0.0 直连加速更新",
+    "summary": "默认线路切换为 IP 直连加速（HTTP/2 长连接、直连证书），退出与注销胶囊视觉优化，并包含完整安全防御。",
+    "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。",
+    "publishedAt": 1798587000,
     "pinned": true,
     "locales": {
-      "en": {
-        "tag": "Update",
-        "title": "XeMCP 1.0.0 released",
-        "summary": "Adds cloud config sync, controller pairing, signature checks and code/resource obfuscation, plus a fixed human-check slider and language polish.",
-        "body": "What's new in 1.0.0:\n\n· Cloud sync: approval policies and sandbox/permission settings follow your account\n· Controller pairing: new controllers must be allowed or denied on the phone first; unpair in My device\n· Hardening: APK signature verification, R8 code obfuscation, resource obfuscation and Rust dangerous-command guard\n· Human check: track and thumb are aligned; sliding to the track end completes it\n· Devices & account: 1400+ device renders built in; up to 5 bound devices per account\n\nThanks for using XeMCP."
-      },
       "zh_CN": {
         "tag": "更新",
-        "title": "XeMCP 1.0.0 正式发布",
-        "summary": "新增云端配置同步、控制端配对、签名校验与代码/资源混淆加固，并优化人机验证滑块与多语言体验。",
-        "body": "本次 1.0.0 更新：\n\n· 云端同步：审批策略与沙箱等权限配置跟随账号同步到云端\n· 控制端配对：新控制端首次控制需在本机允许或拒绝，可在「我的设备」中解除\n· 安全加固：APK 签名校验、R8 代码混淆、资源混淆与 Rust 危险命令拦截\n· 人机验证：滑块轨道与滑块位置对齐，轨道内滑到末端即可完成\n· 设备与账号：内置 1400+ 机型渲染图，每个账号最多绑定 5 台设备\n\n感谢使用 XeMCP。"
+        "title": "XeMCP 1.0.0 直连加速更新",
+        "summary": "默认线路切换为 IP 直连加速（HTTP/2 长连接、直连证书），退出与注销胶囊视觉优化，并包含完整安全防御。",
+        "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。"
       },
       "zh_TW": {
         "tag": "更新",
-        "title": "XeMCP 1.0.0 正式發布",
-        "summary": "新增雲端設定同步、控制端配對、簽章校驗與程式碼/資源混淆加固，並最佳化人機驗證滑桿與多語言體驗。",
-        "body": "本次 1.0.0 更新：\n\n· 雲端同步：審批策略與沙箱等權限設定跟隨帳號同步到雲端\n· 控制端配對：新控制端首次控制需在本機允許或拒絕，可在「我的裝置」中解除\n· 安全加固：APK 簽章校驗、R8 程式碼混淆、資源混淆與 Rust 危險指令攔截\n· 人機驗證：滑桿軌道與滑塊位置對齊，軌道內滑到末端即可完成\n· 裝置與帳號：內建 1400+ 機型渲染圖，每個帳號最多綁定 5 台裝置\n\n感謝使用 XeMCP。"
+        "title": "XeMCP 1.0.0 直連加速更新",
+        "summary": "預設線路改為 IP 直連加速（HTTP/2 長連線、直連憑證），退出與註銷膠囊視覺優化，並含完整安全防禦。",
+        "body": "本次更新內容：\n\n· 連線提速：預設線路改為 IP 直連（HTTP/2 長連線、有效 IP TLS 憑證），省去中繼隧道跳數與慢 DNS。\n· 外觀細節：液態玻璃下「登出」「註銷帳號」膠囊改為透明底色、淺紅文字。\n· 安全防禦：包含 R8/原生庫混淆、資源混淆、APK 簽章校驗與 Rust 危險指令攔截。"
+      },
+      "en": {
+        "tag": "Update",
+        "title": "XeMCP 1.0.0 Direct acceleration update",
+        "summary": "Default server now uses direct IP with HTTP/2 keep-alive, plus lighter capsule styling and full client hardening.",
+        "body": "What's new:\n\n· Faster connection: default server now connects directly to the server IP over HTTP/2 with a valid IP TLS certificate, removing relay hops and slow DNS.\n· Visual polish: liquid-glass Log out and Delete account capsule buttons now have a transparent tint and lighter red text.\n· Hardening: R8/native/resource obfuscation, APK signature verification and Rust dangerous-command protection.\n\nYou can still switch server address in Network settings if needed."
       },
       "ja": {
         "tag": "更新",
-        "title": "XeMCP 1.0.0 リリース",
-        "summary": "クラウド設定同期、コントローラー配対、署名検証とコード/リソース難読化、スライダー修正と多言語改善を追加しました。",
-        "body": "1.0.0 の更新：\n\n· クラウド同期：承認ポリシーやサンドボックス設定をアカウントに同期\n· コントローラー配対：初回制御時に端末で許可/拒否、「マイデバイス」で解除可能\n· セキュリティ強化：APK 署名検証、R8 難読化、リソース難読化、Rust による危険コマンド遮断\n· 人間確認：スライダーのトラックとつまみを整列、トラック内で最後までスライドすれば完了\n· 端末とアカウント：1400 種以上の端末画像を内蔵、1 アカウント最大 5 台\n\nXeMCP をご利用いただきありがとうございます。"
+        "title": "XeMCP 1.0.0 直結高速化アップデート",
+        "summary": "既定サーバーが IP 直結（HTTP/2 長接続）になり、カプセル配色とセキュリティ防御も改善されました。",
+        "body": "更新内容：\n\n· 高速化：既定サーバーを IP 直結（HTTP/2・正当な IP TLS 証明書）に変更し、中継ホップと遅い DNS を削減。\n· 見た目：リキッドグラスの「ログアウト」「アカウント削除」カプセルを透明背景・淡い赤文字に変更。\n· セキュリティ：R8/ネイティブ/リソース難読化、APK 署名検証、Rust 危険コマンド防御を搭載。"
       },
       "ko": {
         "tag": "업데이트",
-        "title": "XeMCP 1.0.0 정식 출시",
-        "summary": "클라우드 설정 동기화, 컨트롤러 페어링, 서명 검증과 코드/리소스 난독화, 슬라이더 수정 및 다국어 개선을 추가했습니다.",
-        "body": "1.0.0 업데이트:\n\n· 클라우드 동기화: 승인 정책과 샌드박스 등 권한 설정을 계정에 동기화\n· 컨트롤러 페어링: 새 컨트롤러의 첫 제어 전에 폰에서 허용/거부, 내 기기에서 해제 가능\n· 보안 강화: APK 서명 검증, R8 난독화, 리소스 난독화, Rust 위험 명령 차단\n· 사람 확인: 트랙과 썸이 정렬되며 트랙 끝까지 밀면 완료\n· 기기 및 계정: 1400개 이상 기기 이미지 내장, 계정당 최대 5대 기기\n\nXeMCP를 사용해 주셔서 감사합니다."
+        "title": "XeMCP 1.0.0 직접 연결 가속 업데이트",
+        "summary": "기본 서버를 IP 직접 연결(HTTP/2 유지)으로 변경하고 캡슐 색상과 보안 방어를 개선했습니다.",
+        "body": "업데이트 내용:\n\n· 속도 향상: 기본 서버를 IP 직접 연결(HTTP/2, 유효한 IP TLS 인증서)로 바꿔 중계 구간과 느린 DNS를 없앴습니다.\n· 디자인: 로그아웃·계정 삭제 캡슐을 투명 배경과 밝은 빨간색 글자로 변경했습니다.\n· 보안: R8/네이티브/리소스 난독화, APK 서명 검증, Rust 위험 명령 차단을 적용했습니다."
       },
       "es": {
         "tag": "Actualización",
-        "title": "XeMCP 1.0.0 disponible",
-        "summary": "Añade sincronización de configuración en la nube, emparejamiento de controladores, verificación de firma y ofuscación, y un deslizador de verificación corregido.",
-        "body": "Novedades de 1.0.0:\n\n· Sincronización: políticas de aprobación y ajustes de sandbox/permissions siguen tu cuenta\n· Emparejamiento: el nuevo controlador debe ser permitido o rechazado en el teléfono; desempareja en Mi dispositivo\n· Seguridad: verificación de firma APK, ofuscación R8, ofuscación de recursos y bloqueo de comandos peligrosos en Rust\n· Verificación humana: pista y control alineados; desliza hasta el final de la pista para completar\n· Dispositivos y cuenta: más de 1400 imágenes de dispositivos; hasta 5 dispositivos por cuenta\n\nGracias por usar XeMCP."
+        "title": "XeMCP 1.0.0 conexión directa acelerada",
+        "summary": "El servidor predeterminado usa IP directa con HTTP/2, además de botones más suaves y defensa completa.",
+        "body": "Novedades:\n\n· Más velocidad: conexión directa a la IP (HTTP/2 y certificado TLS válido para la IP), sin saltos de túnel ni DNS lento.\n· Diseño: los botones «Cerrar sesión» y «Eliminar cuenta» en cápsula tienen fondo transparente y texto rojo claro.\n· Seguridad: ofuscación R8/nativa/de recursos, verificación de firma APK y bloqueo de comandos peligrosos en Rust."
       },
       "fr": {
         "tag": "Mise à jour",
-        "title": "XeMCP 1.0.0 est disponible",
-        "summary": "Ajoute la synchronisation cloud des réglages, l’appairage des contrôleurs, la vérification de signature et l’obfuscation, plus un curseur de vérification corrigé.",
-        "body": "Nouveautés 1.0.0 :\n\n· Synchronisation : politiques d’approbation et réglages sandbox/permissions suivent votre compte\n· Appairage : un nouveau contrôleur doit être autorisé ou refusé sur le téléphone ; désappairez dans Mon appareil\n· Sécurité : vérification de signature APK, obfuscation R8, obfuscation des ressources et blocage des commandes dangereuses en Rust\n· Vérification humaine : piste et curseur alignés ; glissez jusqu’au bout de la piste pour valider\n· Appareils et compte : plus de 1400 rendus d’appareils ; jusqu’à 5 appareils par compte\n\nMerci d’utiliser XeMCP."
+        "title": "XeMCP 1.0.0 connexion directe",
+        "summary": "Le serveur par défaut passe en IP directe (HTTP/2 persistant), avec boutons clarifiés et protection complète.",
+        "body": "Nouveautés :\n\n· Vitesse : serveur par défaut en IP directe (HTTP/2, certificat TLS IP valide), sans saut de tunnel ni DNS lent.\n· Design : capsules Déconnexion et Supprimer le compte avec fond transparent et texte rouge clair.\n· Sécurité : obfuscation R8/native/ressources, vérification de signature APK et blocage de commandes dangereuses en Rust."
       },
       "de": {
         "tag": "Update",
-        "title": "XeMCP 1.0.0 veröffentlicht",
-        "summary": "Fügt Cloud-Synchronisierung der Einstellungen, Controller-Kopplung, Signaturprüfung und Code-/Ressourcen-Obfuskierung sowie einen korrigierten Schieber hinzu.",
-        "body": "Neu in 1.0.0:\n\n· Cloud-Sync: Genehmigungsrichtlinien und Sandbox-/Berechtigungseinstellungen folgen Ihrem Konto\n· Controller-Kopplung: neue Controller müssen am Telefon erlaubt oder abgelehnt werden; entkoppeln unter Mein Gerät\n· Härtung: APK-Signaturprüfung, R8-Obfuskierung, Ressourcen-Obfuskierung und Rust-Schutz vor gefährlichen Befehlen\n· Verifizierung: Spur und Schieber sind ausgerichtet; bis zum Spurende schieben genügt\n· Geräte & Konto: über 1400 Gerätebilder; bis zu 5 Geräte pro Konto\n\nDanke für die Nutzung von XeMCP."
+        "title": "XeMCP 1.0.0 Direktverbindung",
+        "summary": "Standardserver jetzt direkt per IP (HTTP/2-Dauerverbindung), klarere Kapseln und volle Sicherheit.",
+        "body": "Neu:\n\n· Tempo: Direktverbindung zur Server-IP per HTTP/2 mit gültigem IP-TLS-Zertifikat, ohne Tunnel-Umweg oder langsames DNS.\n· Optik: Abmelden- und Konto löschen-Kapseln mit transparentem Hintergrund und hellem Rot-Text.\n· Schutz: R8-/Native-/Ressourcen-Obfuskierung, APK-Signaturprüfung und Rust-Schutz vor gefährlichen Befehlen."
       },
       "ru": {
         "tag": "Обновление",
-        "title": "Вышел XeMCP 1.0.0",
-        "summary": "Добавлены облачная синхронизация настроек, сопряжение контроллеров, проверка подписи и обфускация кода/ресурсов, исправлен ползунок проверки.",
-        "body": "Что нового в 1.0.0:\n\n· Облако: политики подтверждения и настройки песочницы/прав синхронизируются с аккаунтом\n· Сопряжение: новый контроллер нужно разрешить или отклонить на телефоне; отвязать можно в «Моё устройство»\n· Защита: проверка подписи APK, обфускация R8, обфускация ресурсов и блокировка опасных команд в Rust\n· Проверка: дорожка и ползунок выровнены; достаточно провести до конца дорожки\n· Устройства и аккаунт: более 1400 изображений устройств; до 5 устройств на аккаунт\n\nСпасибо за использование XeMCP."
+        "title": "XeMCP 1.0.0 прямое ускоренное подключение",
+        "summary": "Сервер по умолчанию — прямой IP по HTTP/2, облегчённые капсулы кнопок и полная защита.",
+        "body": "Новое:\n\n· Скорость: прямое подключение по IP (HTTP/2, действующий IP TLS-сертификат), без промежуточного туннеля и медленного DNS.\n· Оформление: капсулы «Выйти» и «Удалить аккаунт» с прозрачной заливкой и светло-красным текстом.\n· Защита: обфускация R8/нативного кода/ресурсов, проверка подписи APK и защита Rust от опасных команд."
       },
       "pt": {
         "tag": "Atualização",
-        "title": "XeMCP 1.0.0 lançado",
-        "summary": "Adiciona sincronização de configurações na nuvem, pareamento de controladores, verificação de assinatura e ofuscação, e corrige o controle deslizante.",
-        "body": "Novidades da 1.0.0:\n\n· Nuvem: políticas de aprovação e ajustes de sandbox/permissões acompanham sua conta\n· Pareamento: novo controlador precisa ser permitido ou recusado no celular; desemparelhe em Meu dispositivo\n· Segurança: verificação de assinatura APK, ofuscação R8, ofuscação de recursos e bloqueio de comandos perigosos em Rust\n· Verificação humana: trilho e botão alinhados; deslize até o fim do trilho para concluir\n· Dispositivos e conta: mais de 1400 imagens de dispositivos; até 5 dispositivos por conta\n\nObrigado por usar o XeMCP."
+        "title": "XeMCP 1.0.0 conexão direta",
+        "summary": "Servidor padrão agora usa IP direto com HTTP/2, cápsulas mais claras e defesa completa.",
+        "body": "Novidades:\n\n· Mais rápido: IP direto via HTTP/2 com certificado TLS de IP válido, sem túnel intermediário ou DNS lento.\n· Design: cápsulas Sair e Excluir conta com fundo transparente e texto vermelho-claro.\n· Segurança: ofuscação R8/nativa/de recursos, verificação de assinatura APK e proteção Rust contra comandos perigosos."
       },
       "it": {
         "tag": "Aggiornamento",
-        "title": "Rilasciato XeMCP 1.0.0",
-        "summary": "Aggiunge sincronizzazione cloud delle impostazioni, abbinamento dei controller, verifica della firma e offuscamento, e corregge il cursore di verifica.",
-        "body": "Novità della 1.0.0:\n\n· Cloud: politiche di approvazione e impostazioni sandbox/permessi seguono l’account\n· Abbinamento: il nuovo controller va autorizzato o rifiutato sul telefono; scollega in Il mio dispositivo\n· Sicurezza: verifica firma APK, offuscamento R8, offuscamento risorse e blocco comandi pericolosi in Rust\n· Verifica umana: binario e cursore allineati; scorri fino alla fine del binario per completare\n· Dispositivi e account: oltre 1400 immagini di dispositivi; fino a 5 dispositivi per account\n\nGrazie per usare XeMCP."
+        "title": "XeMCP 1.0.0 connessione diretta",
+        "summary": "Server predefinito con IP diretto (HTTP/2), capsule più leggere e difesa completa.",
+        "body": "Novità:\n\n· Velocità: connessione diretta all'IP via HTTP/2 con certificato TLS IP valido, senza hop di tunnel o DNS lento.\n· Design: capsule Esci ed Elimina account con sfondo trasparente e testo rosso chiaro.\n· Sicurezza: offuscamento R8/nativo/risorse, verifica firma APK e protezione Rust da comandi pericolosi."
       },
       "ar": {
         "tag": "تحديث",
-        "title": "إطلاق XeMCP 1.0.0",
-        "summary": "يضيف مزامنة الإعدادات السحابية واقتران المتحكم والتحقق من التوقيع وتشويش الشيفرة والموارد، ويصلح شريط التحقق.",
-        "body": "الجديد في 1.0.0:\n\n· المزامنة السحابية: سياسات الموافقة وإعدادات الصندوق الرملي والأذونات تتبع حسابك\n· اقتران المتحكم: يجب السماح للمتحكم الجديد أو رفضه على الهاتف؛ يمكن فك الاقتران من جهازي\n· تعزيز الأمان: التحقق من توقيع APK وتشويش R8 وتشويش الموارد وحماية Rust من الأوامر الخطرة\n· التحقق البشري: المسار والمقبض متطابقان؛ اسحب حتى نهاية المسار لإكمال التحقق\n· الأجهزة والحساب: أكثر من 1400 صورة أجهزة؛ حتى 5 أجهزة لكل حساب\n\nشكرًا لاستخدامك XeMCP."
+        "title": "XeMCP 1.0.0 اتصال مباشر أسرع",
+        "summary": "الخادم الافتراضي أصبح يتصل بالـ IP مباشرة عبر HTTP/2 مع أزرار أفتح وحماية كاملة.",
+        "body": "محتوى التحديث:\n\n· سرعة أعلى: اتصال مباشر بالـ IP عبر HTTP/2 مع شهادة TLS صالحة للـ IP، دون قفزات النفق أو DNS البطيء.\n· المظهر: أزرار تسجيل الخروج وحذف الحساب بخلفية شفافة ونص أحمر فاتح.\n· الحماية: تشويش R8 والمكتبات والموارد والتحقق من توقيع APK وحظر الأوامر الخطرة في Rust."
       },
       "hi": {
         "tag": "अपडेट",
-        "title": "XeMCP 1.0.0 जारी",
-        "summary": "क्लाउड सेटिंग्स सिंक, कंट्रोलर पेयरिंग, सिग्नेचर जाँच व कोड/संसाधन ऑब्फस्केशन, और स्लाइडर सुधार जोड़े गए हैं।",
-        "body": "1.0.0 में नया:\n\n· क्लाउड सिंक: स्वीकृति नीतियाँ और सैंडबॉक्स/अनुमति सेटिंग्स खाते के साथ सिंक होती हैं\n· कंट्रोलर पेयरिंग: नए कंट्रोलर को फ़ोन पर पहले अनुमति/अस्वीकार करें; मेरा डिवाइस से अनपेयर करें\n· सुरक्षा: APK सिग्नेचर जाँच, R8 ऑब्फस्केशन, संसाधन ऑब्फस्केशन और Rust खतरनाक कमांड गार्ड\n· मानव जाँच: ट्रैक और थंब संरेखित; ट्रैक के अंत तक स्लाइड करने पर पूर्ण\n· डिवाइस व खाता: 1400+ डिवाइस चित्र; प्रति खाता अधिकतम 5 डिवाइस\n\nXeMCP उपयोग करने के लिए धन्यवाद।"
+        "title": "XeMCP 1.0.0 सीधा कनेक्शन अपडेट",
+        "summary": "डिफ़ॉल्ट सर्वर अब IP सीधा कनेक्शन (HTTP/2) पर है, हल्के रंग की कैप्सूल और पूरी सुरक्षा।",
+        "body": "नया क्या है:\n\n· तेज़ कनेक्शन: सीधा IP कनेक्शन (HTTP/2 और मान्य IP TLS प्रमाणपत्र), टनल हॉप और धीमा DNS नहीं।\n· डिज़ाइन: लॉगआउट और खाता हटाने की कैप्सूल पारदर्शी पृष्ठभूमि और हल्के लाल टेक्स्ट के साथ।\n· सुरक्षा: R8/नेटिव/संसाधन ऑब्फस्केशन, APK सिग्नेचर जाँच और Rust खतरनाक कमांड सुरक्षा।"
       },
       "id": {
         "tag": "Pembaruan",
-        "title": "XeMCP 1.0.0 dirilis",
-        "summary": "Menambahkan sinkronisasi pengaturan cloud, pemasangan pengendali, verifikasi tanda tangan dan obfuskasi, serta perbaikan penggeser verifikasi.",
-        "body": "Baru di 1.0.0:\n\n· Sinkron cloud: kebijakan persetujuan dan pengaturan sandbox/izin mengikuti akun Anda\n· Pemasangan: pengendali baru harus diizinkan atau ditolak di ponsel; lepas di Perangkat saya\n· Pengamanan: verifikasi tanda tangan APK, obfuskasi R8, obfuskasi resource, dan blokir perintah berbahaya di Rust\n· Verifikasi manusia: rel dan tombol sejajar; geser hingga ujung rel untuk selesai\n· Perangkat & akun: 1400+ gambar perangkat; maksimal 5 perangkat per akun\n\nTerima kasih telah menggunakan XeMCP."
+        "title": "XeMCP 1.0.0 koneksi langsung",
+        "summary": "Server default kini memakai IP langsung (HTTP/2), kapsul warna lembut dan perlindungan lengkap.",
+        "body": "Yang baru:\n\n· Lebih cepat: koneksi langsung ke IP lewat HTTP/2 dengan sertifikat TLS IP valid, tanpa lompatan tunnel atau DNS lambat.\n· Tampilan: kapsul Keluar dan Hapus akun berlatar transparan dengan teks merah muda terang.\n· Keamanan: obfuskasi R8/natif/resource, verifikasi tanda tangan APK, dan pemblokiran perintah berbahaya di Rust."
       },
       "tr": {
         "tag": "Güncelleme",
-        "title": "XeMCP 1.0.0 yayınlandı",
-        "summary": "Bulut ayar senkronizasyonu, denetleyici eşleştirme, imza doğrulama ve kod/kaynak gizleme ile düzeltilmiş doğrulama kaydırıcısı eklendi.",
-        "body": "1.0.0 yenilikleri:\n\n· Bulut senkronizasyonu: onay ilkeleri ve sandbox/izin ayarları hesabınızla eşitlenir\n· Eşleştirme: yeni denetleyici telefonda önce izin verilmeli veya reddedilmeli; Cihazım bölümünden kaldırılabilir\n· Güvenlik: APK imza doğrulama, R8 gizleme, kaynak gizleme ve Rust tehlikeli komut koruması\n· İnsan doğrulaması: ray ve topuz hizalandı; rayın sonuna kaydırmak yeterli\n· Cihaz ve hesap: 1400+ cihaz görseli; hesap başına en fazla 5 cihaz\n\nXeMCP’yi kullandığınız için teşekkürler."
+        "title": "XeMCP 1.0.0 doğrudan bağlantı",
+        "summary": "Varsayılan sunucu artık HTTP/2 ile doğrudan IP kullanıyor; kapsül renkleri ve güvenlik güncellendi.",
+        "body": "Yenilikler:\n\n· Hız: HTTP/2 üzerinden geçerli IP TLS sertifikasıyla doğrudan IP bağlantısı; tünel ara hopları ve yavaş DNS yok.\n· Tasarım: Çıkış yap ve Hesabı sil kapsülleri şeffaf arka planlı, açık kırmızı metinli.\n· Güvenlik: R8/yerel/kaynak gizleme, APK imza doğrulama ve Rust tehlikeli komut koruması."
       },
       "vi": {
         "tag": "Cập nhật",
-        "title": "Phát hành XeMCP 1.0.0",
-        "summary": "Bổ sung đồng bộ cấu hình đám mây, ghép nối bộ điều khiển, xác minh chữ ký và làm mờ mã/tài nguyên, sửa thanh trượt xác minh.",
-        "body": "Có gì mới trong 1.0.0:\n\n· Đồng bộ đám mây: chính sách duyệt và cài đặt sandbox/quyền đồng bộ theo tài khoản\n· Ghép nối: bộ điều khiển mới phải được cho phép hoặc từ chối trên điện thoại; hủy ghép trong Thiết bị của tôi\n· Tăng cường bảo mật: xác minh chữ ký APK, làm mờ R8, làm mờ tài nguyên và chặn lệnh nguy hiểm bằng Rust\n· Xác minh con người: rãnh và nút trượt thẳng hàng; trượt đến cuối rãnh là hoàn tất\n· Thiết bị & tài khoản: hơn 1400 ảnh thiết bị; tối đa 5 thiết bị mỗi tài khoản\n\nCảm ơn bạn đã sử dụng XeMCP."
+        "title": "XeMCP 1.0.0 kết nối trực tiếp",
+        "summary": "Máy chủ mặc định kết nối IP trực tiếp qua HTTP/2, nút màu nhẹ và bảo mật đầy đủ.",
+        "body": "Nội dung mới:\n\n· Nhanh hơn: kết nối IP trực tiếp qua HTTP/2 với chứng chỉ TLS IP hợp lệ, bỏ chặng tunnel và DNS chậm.\n· Giao diện: nút Đăng xuất và Xóa tài khoản có nền trong suốt, chữ đỏ nhạt.\n· Bảo mật: làm mờ R8/mã gốc/tài nguyên, xác minh chữ ký APK và chặn lệnh nguy hiểm bằng Rust."
       }
     }
   },
