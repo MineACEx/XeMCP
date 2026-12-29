@@ -2,6 +2,8 @@
 
 ### 简体中文
 
+- 我的设备默认隐藏设备 ID，长按 3 秒查看，轻点或切至后台重新隐藏。卡片说明与小标题对齐。
+
 - 提前解码主题预览图，减少首次进入主题设置时的卡顿，保留原有清晰度和动画。
 
 - 网络设置增加副标题，令牌操作根据有效期区分生成与替换，更新控制端空列表图标。
@@ -25,6 +27,8 @@
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- My Device now masks the device ID. Hold for 3 seconds to reveal it, then tap or leave the app to hide it. Card notes align with section headings.
 
 - Preload the theme preview to reduce stutter on first entry without changing image resolution or animations.
 
