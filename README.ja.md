@@ -1,15 +1,23 @@
-# XeMCP
+<p align="center">
+  <img src="docs/xemcp.svg" width="100%" alt="XeMCP">
+</p>
 
-[简体中文](https://github.com/MineACEx/XeMCP/blob/main/README.md) · [English](https://github.com/MineACEx/XeMCP/blob/main/README.en.md) · [日本語](https://github.com/MineACEx/XeMCP/blob/main/README.ja.md)
+<p align="center">
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a>
+</p>
 
-[![Release v1.0.0](docs/badges/release.svg)](https://github.com/MineACEx/XeMCP/releases/latest)
-[![Android 13+](docs/badges/android.svg)](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)
-[![MCP Streamable HTTP](docs/badges/mcp.svg)](https://github.com/MineACEx/XeMCP/blob/main/xemcp/SKILL.md)
-[![Apache License 2.0](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
+<p align="center"><strong>AI で Android 端末の状態を確認し、操作はスマホで承認できます。</strong></p>
 
-AI クライアントで Android 端末のバッテリー残量や空き容量を確認し、操作の許可を端末側で管理できます。
+<p align="center">
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>APK</strong></a> · <a href="CHANGELOG.md"><strong>更新履歴</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip"><strong>スキル</strong></a> · <a href="client/"><strong>ソース</strong></a>
+</p>
 
-**[APK をダウンロード](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)** · [更新履歴（中国語・英語）](https://github.com/MineACEx/XeMCP/blob/main/CHANGELOG.md) · [スキルを入手](https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip)
+<p align="center">
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest"><img alt="Release v1.0.0" src="docs/badges/release.svg"></a>
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest"><img alt="Android 13+" src="docs/badges/android.svg"></a>
+  <a href="xemcp/SKILL.md"><img alt="MCP Streamable HTTP" src="docs/badges/mcp.svg"></a>
+  <a href="LICENSE.md"><img alt="Apache License 2.0" src="docs/badges/license.svg"></a>
+</p>
 
 ## 接続方法
 

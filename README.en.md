@@ -1,15 +1,23 @@
-# XeMCP
+<p align="center">
+  <img src="docs/xemcp.svg" width="100%" alt="XeMCP">
+</p>
 
-[简体中文](https://github.com/MineACEx/XeMCP/blob/main/README.md) · [English](https://github.com/MineACEx/XeMCP/blob/main/README.en.md) · [日本語](https://github.com/MineACEx/XeMCP/blob/main/README.ja.md)
+<p align="center">
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a>
+</p>
 
-[![Release v1.0.0](docs/badges/release.svg)](https://github.com/MineACEx/XeMCP/releases/latest)
-[![Android 13+](docs/badges/android.svg)](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)
-[![MCP Streamable HTTP](docs/badges/mcp.svg)](https://github.com/MineACEx/XeMCP/blob/main/xemcp/SKILL.md)
-[![Apache License 2.0](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
+<p align="center"><strong>Check your Android phone’s status from an AI client. Approve actions on your phone.</strong></p>
 
-Ask your AI client about your Android phone’s battery, storage or device status. Review requests and manage access on the phone.
+<p align="center">
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>Download&nbsp;APK</strong></a> · <a href="CHANGELOG.md"><strong>Release&nbsp;notes</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip"><strong>Skill</strong></a> · <a href="client/"><strong>Source</strong></a>
+</p>
 
-**[Download the Android APK](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)** · [Release notes](https://github.com/MineACEx/XeMCP/blob/main/CHANGELOG.md) · [Download the skill](https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip)
+<p align="center">
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest"><img alt="Release v1.0.0" src="docs/badges/release.svg"></a>
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest"><img alt="Android 13+" src="docs/badges/android.svg"></a>
+  <a href="xemcp/SKILL.md"><img alt="MCP Streamable HTTP" src="docs/badges/mcp.svg"></a>
+  <a href="LICENSE.md"><img alt="Apache License 2.0" src="docs/badges/license.svg"></a>
+</p>
 
 ## Connect your first client
 
