@@ -19,43 +19,48 @@
   <a href="LICENSE.md"><img alt="Apache License 2.0" src="docs/badges/license.svg"></a>
 </p>
 
-## 从哪里开始
+## 用安卓手机连接 AI
 
-| 你的目标 | 选择 |
+在同一台 Android 手机上安装 [XeMCP 正式版](https://github.com/MineACEx/XeMCP/releases/latest) 和 AI 应用。XeMCP 负责连接手机、处理请求和显示审批。AI 应用需要能安全地调用远程 MCP，或能用受保护的凭据发送 HTTPS 请求并维持会话。**无需先找「云端 MCP」菜单。**
+
+只想在手机上查看设备状态？[XeMCP Local](client/) 可以独立运行，无需账号或服务器，也不提供远程端点。
+
+### 1. 先问 AI，再生成令牌
+
+把下面这段话发给手机上的 AI。里面不需要填写任何秘密。
+
+> 我想只用安卓手机连接 XeMCP。请检查当前对话有没有可用的 XeMCP 工具。如果没有，请确认你能否安全接收完整的 MCP 端点和客户端令牌，向该端点发送带 Bearer 认证的请求并保持会话。请打开应用自带的安全填写界面，或告诉我手机上具体在哪里填写。如果不支持，请说明缺少哪项能力。不要让我把网址或令牌发到聊天里。
+
+### 2. 根据手机上的实际入口选择
+
+| 你看到的功能 | 怎么做 |
 | :-- | :-- |
-| 让 AI 查询或操作手机 | [下载正式版 APK](https://github.com/MineACEx/XeMCP/releases/latest)，先按下表检查 AI 客户端的能力 |
-| 只在手机上看设备状态、管理权限 | [从源码构建 XeMCP Local](client/)，无需账号或服务器，不提供远程 MCP 端点 |
+| **安全凭据库**，例如 Muse | 请 AI 为 XeMCP 打开安全填写界面。若支持两个字段，将端点和令牌放在同一条连接记录的不同字段里。 |
+| **没有凭据库，有专用连接设置** | 在私有的服务器地址栏填端点，在受保护的 Bearer 或 Token 栏填令牌。若支持仅本次会话使用，可选择不保存，下次再填。 |
+| **只有聊天、附件或 Skill** | 先不要生成令牌。可换用支持上述能力的安卓客户端，或只在本机查看设备信息。不要把凭据写进聊天、文件或提示词。 |
 
-## Muse 和 WorkBuddy 怎么接入？
+**Muse**　[Meta 说明](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)提到自定义连接器和安全凭据库。可先请 Muse 创建 XeMCP 连接器。若安全表单只能存令牌，网址填连接器的私有地址栏。能保存凭据并不保证当前版本能调用 XeMCP。
 
-不用找名叫「云端 MCP」的菜单。**先确认当前客户端能否连接指定的 HTTPS 地址、安全地发送 Bearer 令牌，并在多次请求间保留会话。** 有连接器或能导入 Skill，都不足以证明这三项可用。
+**WorkBuddy**　只用手机时，先检查当前会话能否独立完成上面的步骤。[「连接电脑」模式](https://www.workbuddy.cn/docs/workbuddyapp/features/Multidevice)下，手机只能选用电脑端的连接器，未授权的连接器需要在电脑上授权。尚未确认安卓独立模式支持自定义 XeMCP 接入。
 
-| 你使用的客户端 | 先做这一步 |
+### 3. 回到 XeMCP，分别填写两项
+
+登录正式版，点 **本机设备 → MCP 连接**，确认显示「MCP 已连接」。每次复制一项，切回 AI 应用的安全表单填写。
+
+| 字段 | 在 XeMCP 里取什么 |
 | :-- | :-- |
-| **Muse（Meta AI）** | 按 [Meta 的说明](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)，直接请 Muse 创建自定义连接器。可以复制下方提示词，先不提供任何凭据。 |
-| **WorkBuddy** | 打开[连接器管理](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector)，查看右上角是否有「自定义连接器」。如能添加 MCP 服务，检查是否支持远程 HTTP 和认证请求头。[开发者文档](https://open.workbuddy.cn/docs/connector)中的配置项不一定出现在当前界面。 |
-| **其他 MCP 客户端** | 查看能否添加 `Streamable HTTP` 服务，并使用 `Bearer` 认证或安全注入 `Authorization` 请求头。 |
+| 服务地址 / URL | 点 **复制 MCP 端点**，保留整个 HTTPS 网址和末尾的 `/mcp` |
+| 客户端令牌 / Token | 短时连接选 **临时令牌**，长期使用选 **生成或轮换读写令牌**。将仅显示一次的令牌填入受保护的字段 |
 
-**可直接发给 AI**
+如果需要选择传输方式，选 `Streamable HTTP`。专用 Bearer 栏只填令牌本身。**不要把令牌拼进网址**，也不要使用设备令牌或登录密码。轮换会影响使用旧令牌的其他客户端。
 
-> 我想用 XeMCP 连接自己的 Android 手机。请先确认你能否创建自定义连接器，向我指定的 HTTPS 端点发送 MCP 请求，通过安全凭据栏设置 Bearer 令牌，并保留 Mcp-Session-Id。先告诉我支持哪些能力、在哪里填写凭据。不要让我把令牌贴进聊天，也不要执行手机操作。
+优先用「临时令牌」设置 30 秒至 30 分钟的有效期，可提前单独撤销。普通令牌有效期 30 天。两种令牌可同时使用，重新生成只替换同类令牌。若未看到临时入口，请更新应用与中继或使用现有令牌。
 
-<details>
-<summary><strong>只有 Skill、本地命令或普通对话，怎么办？</strong></summary>
+### 4. 验证手机是否真的连上了
 
-- **只能导入 Skill**　[SKILL.md](xemcp/SKILL.md) 和 [ZIP 包](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/xemcp-skill.zip) 提供操作说明，不会新增网络权限、创建连接器或完成配对。
-- **只支持本地命令（stdio）**　XeMCP 提供的是 HTTPS 端点，不能把网址填到命令栏。可改用支持远程 HTTP 的客户端。
-- **能发 HTTP 请求，但不能保存凭据或会话**　先停在这里。不要把令牌放进提示词、网址或公开配置。若能安全保存两者，可按 [协议说明](xemcp/SKILL.md)实现自定义连接器。
+> 请只调用 XeMCP 的 `get_status`，告诉我手机型号和 Android 版本。如果没有收到手机返回的数据，请说明卡在哪一步。
 
-</details>
-
-## 首次连接与验证
-
-1. **手机端**　登录正式版，打开 **本机设备 → MCP 连接**。确认中继已连接，复制完整端点。
-2. **连接器**　把端点填入服务地址栏。传输方式选 `Streamable HTTP`。如果有 `Bearer` 凭据栏，只填客户端令牌。已有令牌可以沿用，轮换会影响其他客户端。
-3. **只读验证**　请 AI 调用 `get_status` 并返回手机型号和 Android 版本。若出现配对请求，核对控制端名称后再决定是否允许。仅列出工具还不能证明手机已响应。
-
-验证通过后可以问「手机还剩多少电？正在充电吗？」如果遇到 401、会话丢失或配对超时，请看[连接诊断](xemcp/SKILL.md#连接诊断)。
+手机出现配对请求时，核对控制端名称后再决定是否允许。仅导入 [Skill](xemcp/SKILL.md) 或列出工具，还不能证明手机已经响应。验证成功后可以问「手机还剩多少电？正在充电吗？」遇到 401、会话丢失或配对超时，请看[连接诊断](xemcp/SKILL.md#连接诊断)。
 
 ## 在手机上管理访问
 
