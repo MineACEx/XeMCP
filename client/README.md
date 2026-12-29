@@ -25,3 +25,9 @@ For Android, generate a local host in a disposable copy with `flutter create --p
 - [Widget and translation tests](test/)
 
 [Apache License 2.0](../LICENSE.md) · [Security](../SECURITY.md)
+
+## Contributors
+
+[MineACEx](https://github.com/MineACEx) maintains XeMCP. ChatGPT and DeepSeek assisted with development. GitHub links ChatGPT’s commit attribution to [@codex](https://github.com/codex).
+
+To check a UI change, run `flutter test test/demo_test.dart` for onboarding and `flutter test test/weight_test.dart` for layout, gestures and loading indicators. Run `flutter test test/locale_coverage_test.dart` after changing translations.
