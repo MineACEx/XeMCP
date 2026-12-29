@@ -1,3 +1,5 @@
+import 'widgets/app_route.dart';
+
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
@@ -36,6 +38,37 @@ class UpdatePage extends StatefulWidget {
 
 class _UpdateState extends State<UpdatePage> {
   late final notes = rootBundle.loadString('changes.md');
+  Animation<double>? entrance;
+  bool ready = false;
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final route = ModalRoute.of(context);
+    final animation = route is AppRoute ? route.entrance : route?.animation;
+    if (ready) return;
+    if (animation == null || animation.isCompleted) {
+      ready = true;
+      return;
+    }
+    if (animation != entrance) {
+      entrance?.removeStatusListener(status);
+      entrance = animation..addStatusListener(status);
+    }
+  }
+
+  void status(AnimationStatus value) {
+    if (value == AnimationStatus.completed && mounted) {
+      entrance?.removeStatusListener(status);
+      setState(() => ready = true);
+    }
+  }
+
+  @override
+  void dispose() {
+    entrance?.removeStatusListener(status);
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) => ScrollCollapsePage(
     title: updateText(context, 4),
@@ -45,18 +78,20 @@ class _UpdateState extends State<UpdatePage> {
         children: [
           Padding(
             padding: const EdgeInsets.all(20),
-            child: FutureBuilder<String>(
-              future: notes,
-              builder: (context, snapshot) {
-                if (snapshot.hasError) return Text(tr(context, '执行失败'));
-                if (!snapshot.hasData)
-                  return const CupertinoActivityIndicator();
-                return MarkdownBody(
-                  data: snapshot.requireData,
-                  imageBuilder: (_, _, _) => const SizedBox.shrink(),
-                );
-              },
-            ),
+            child: !ready
+                ? const CupertinoActivityIndicator()
+                : FutureBuilder<String>(
+                    future: notes,
+                    builder: (context, snapshot) {
+                      if (snapshot.hasError) return Text(tr(context, '执行失败'));
+                      if (!snapshot.hasData)
+                        return const CupertinoActivityIndicator();
+                      return MarkdownBody(
+                        data: snapshot.requireData,
+                        imageBuilder: (_, _, _) => const SizedBox.shrink(),
+                      );
+                    },
+                  ),
           ),
         ],
       ),

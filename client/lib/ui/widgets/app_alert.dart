@@ -120,7 +120,8 @@ class AppAlert extends StatelessWidget {
     required this.content,
     required this.actions,
   });
-  final Text title, content;
+  final Text title;
+  final Widget content;
   final List<CupertinoDialogAction> actions;
 
   @override
@@ -136,35 +137,17 @@ class AppAlert extends StatelessWidget {
         actions: actions,
       );
     }
-    final route = ModalRoute.of(context)?.animation;
-    if (route == null) return _dialog(context, null);
-    return AnimatedBuilder(
-      animation: route,
-      builder: (context, _) => _dialog(context, route),
-    );
-  }
-
-  Widget _dialog(BuildContext context, Animation<double>? route) {
-    final surface = modalSettings(context);
-    final fade = route?.status == AnimationStatus.reverse
-        ? const Interval(
-            .06,
-            1,
-            curve: Curves.easeInOut,
-          ).transform(route!.value.clamp(0.0, 1.0))
-        : 1.0;
+    // GlassMaterializeTransition already scales effective blur and frost
+    // with visibility. Keep the filter configuration stable during teardown.
+    final body = content;
+    final message = body is Text && body.style == null ? body.data : null;
     return lg.GlassDialog(
       title: title.data,
-      quality: lg.GlassQuality.premium,
+      quality: actionQuality,
       actionShape: const lg.LiquidRoundedSuperellipse(borderRadius: 24),
-      message: content.style == null ? content.data : null,
-      content: content.style != null || content.data == null ? content : null,
-      settings: surface.copyWith(
-        blur: surface.blur * fade,
-        frost: surface.frost * fade,
-        frostOpacity: surface.frostOpacity * fade,
-        refractiveIndex: 1 + (surface.refractiveIndex - 1) * fade,
-      ),
+      message: message,
+      content: message == null ? content : null,
+      settings: modalSettings(context),
       actions: [
         for (final a in actions)
           lg.GlassDialogAction(

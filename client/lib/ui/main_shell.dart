@@ -60,14 +60,17 @@ class _AppTabStripState extends State<AppTabStrip> {
           children: [
             AppIcon(data),
             const Positioned(
-              right: -3,
-              top: -1,
+              right: -2,
+              top: 0,
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   color: Color(0xFFFF3B30),
                 ),
-                child: SizedBox.square(dimension: 8),
+                child: SizedBox.square(
+                  key: ValueKey("approval-dot"),
+                  dimension: 9,
+                ),
               ),
             ),
           ],
@@ -76,12 +79,18 @@ class _AppTabStripState extends State<AppTabStrip> {
 
       final dark = CupertinoTheme.brightnessOf(context) == Brightness.dark;
       final foreground = CupertinoColors.label.resolveFrom(context);
-      final material = glassSettings(context);
+      final base = glassSettings(context);
+      final alpha = base.glassColor.a;
+      final sat = AppTheme.instance.saturation;
+      final material = base.copyWith(
+        saturation: sat,
+        glassColor: base.glassColor.withValues(alpha: alpha * .78),
+      );
       final bar = lg.GlassTabBar.bottom(
         spacing: 8,
         key: ValueKey(CupertinoTheme.brightnessOf(context)),
-        quality: lg.GlassQuality.premium,
-        backgroundQuality: lg.GlassQuality.premium,
+        quality: actionQuality,
+        backgroundQuality: actionQuality,
         unselectedIconColor: foreground,
         unselectedLabelColor: foreground,
         indicatorColor: dark
@@ -101,12 +110,12 @@ class _AppTabStripState extends State<AppTabStrip> {
         // Keep the library capsule sentinel during drag and bloom.
         iconSize: 23,
         iconLabelSpacing: 2,
-        glowOpacity: 0,
+        glowOpacity: enhancedGlass ? 0.6 : 0,
         pressScale: MediaQuery.disableAnimationsOf(context) ? 1 : 1.015,
         settings: dark
             ? material.copyWith(
                 glassColor: const Color(0xFF1C1C1E)
-                    .withValues(alpha: .42 + .58 * material.glassColor.a),
+                    .withValues(alpha: .18 + .76 * material.glassColor.a),
               )
             : material,
         indicatorSettings: lensSettings,
@@ -271,8 +280,8 @@ class _AppTabStripState extends State<AppTabStrip> {
                                             if (i == 1 &&
                                                 widget.showApprovalBadge)
                                               Positioned(
-                                                right: -4,
-                                                top: -2,
+                                                right: -3,
+                                                top: -1,
                                                 child: Container(
                                                   width: 9,
                                                   height: 9,

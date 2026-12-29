@@ -38,13 +38,20 @@ class _MovingCheckState extends State<MovingCheck> {
       anchors
         ..clear()
         ..addAll(List.generate(widget.count, (_) => GlobalKey()));
-      target = null;
+      target.value = null;
     }
-    if (widget.selected < 0 || widget.selected >= widget.count) target = null;
+    if (widget.selected < 0 || widget.selected >= widget.count) {
+      target.value = null;
+    }
   }
 
   final stack = GlobalKey();
-  Offset? target;
+  final target = ValueNotifier<Offset?>(null);
+  @override
+  void dispose() {
+    target.dispose();
+    super.dispose();
+  }
 
   // Measure the actual row centres so translated subtitles may wrap.
   void measure(Duration _) {
@@ -57,7 +64,7 @@ class _MovingCheckState extends State<MovingCheck> {
             as RenderBox?;
     if (box == null || row == null || !row.hasSize) return;
     final p = row.localToGlobal(Offset.zero, ancestor: box);
-    if (target != p) setState(() => target = p);
+    target.value = p;
   }
 
   @override
@@ -73,21 +80,29 @@ class _MovingCheckState extends State<MovingCheck> {
             child: SizedBox.square(
               key: anchors[i],
               dimension: 20,
-              child: target == null && i == widget.selected
-                  ? widget.mark
+              child: i == widget.selected
+                  ? ValueListenableBuilder<Offset?>(
+                      valueListenable: target,
+                      builder: (_, p, _) =>
+                          p == null ? widget.mark : const SizedBox.shrink(),
+                    )
                   : null,
             ),
           ),
         ),
-        if (target != null)
-          AnimatedPositioned(
-            key: widget.markKey,
-            duration: selectionDuration(context),
-            curve: selectionCurve,
-            left: target!.dx,
-            top: target!.dy,
-            child: IgnorePointer(child: widget.mark),
-          ),
+        ValueListenableBuilder<Offset?>(
+          valueListenable: target,
+          builder: (_, position, _) => position == null
+              ? const SizedBox.shrink()
+              : AnimatedPositioned(
+                  key: widget.markKey,
+                  duration: selectionDuration(context),
+                  curve: selectionCurve,
+                  left: position.dx,
+                  top: position.dy,
+                  child: IgnorePointer(child: widget.mark),
+                ),
+        ),
       ],
     );
   }

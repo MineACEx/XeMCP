@@ -36,6 +36,10 @@ class _LocalState extends State<LocalHome> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted)
+        precacheImage(ThemePage.photos[ThemePage.currentPhoto], context);
+    });
     refresh();
   }
 
@@ -121,6 +125,7 @@ class _LocalState extends State<LocalHome> with WidgetsBindingObserver {
     }
 
     return ScrollCollapsePage(
+      lazy: true,
       title: 'XeMCP Local',
       children: [
         InsetCard(

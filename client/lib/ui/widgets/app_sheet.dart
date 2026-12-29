@@ -8,16 +8,18 @@ Future<T?> showAppSheet<T>({
   required double height,
   required WidgetBuilder builder,
 }) {
+  final enhance = enhancedGlass;
+  final motion = enhance && !MediaQuery.disableAnimationsOf(context);
   final safe = MediaQuery.viewPaddingOf(context).bottom;
   final gap = (safe + 14).clamp(28.0, double.infinity);
   return lg.GlassModalSheet.show<T>(
     context: context,
     settings: sheetSettings(context),
-    quality: lg.GlassQuality.standard,
-    enableSaturationGlow: false,
-    enableInteractionGlow: false,
-    stretch: 0,
-    interactionScale: 1,
+    quality: enhance ? lg.GlassQuality.premium : lg.GlassQuality.standard,
+    enableSaturationGlow: enhance,
+    enableInteractionGlow: enhance,
+    stretch: motion ? 0.5 : 0,
+    interactionScale: motion ? 1.01 : 1,
     sheetAnimationStyle: const AnimationStyle(
       duration: Duration(milliseconds: 290),
       reverseDuration: Duration(milliseconds: 235),

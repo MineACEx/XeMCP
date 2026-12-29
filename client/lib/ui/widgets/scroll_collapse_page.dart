@@ -17,16 +17,23 @@ class ScrollCollapsePage extends StatelessWidget {
     required this.title,
     required this.children,
     this.back = false,
+    this.lazy = false,
   });
   final String title;
   final List<Widget> children;
   final bool back;
+  final bool lazy;
 
   @override
   Widget build(BuildContext context) {
     final insets = MediaQuery.paddingOf(context);
     if (CardCorners.isModern(context)) {
-      return _GlassPage(title: title, back: back, children: children);
+      return _GlassPage(
+        title: title,
+        back: back,
+        lazy: lazy,
+        children: children,
+      );
     }
     final header = _Title(title, insets.top, back);
     return CupertinoPageScaffold(
@@ -39,28 +46,39 @@ class ScrollCollapsePage extends StatelessWidget {
           ),
           slivers: [
             SliverPersistentHeader(pinned: true, delegate: header),
-            SliverToBoxAdapter(
-              child: ConstrainedBox(
-                constraints: BoxConstraints(
-                  minHeight: (bounds.maxHeight - header.minExtent).clamp(
-                    0.0,
-                    double.infinity,
-                  ),
+            if (lazy)
+              SliverPadding(
+                padding: EdgeInsets.fromLTRB(
+                  insets.left + 20,
+                  12,
+                  insets.right + 20,
+                  insets.bottom + (back ? 36 : 112),
                 ),
-                child: Padding(
-                  padding: EdgeInsets.fromLTRB(
-                    insets.left + 20,
-                    12,
-                    insets.right + 20,
-                    insets.bottom + (back ? 36 : 112),
+                sliver: SliverList.list(children: children),
+              )
+            else
+              SliverToBoxAdapter(
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(
+                    minHeight: (bounds.maxHeight - header.minExtent).clamp(
+                      0.0,
+                      double.infinity,
+                    ),
                   ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: children,
+                  child: Padding(
+                    padding: EdgeInsets.fromLTRB(
+                      insets.left + 20,
+                      12,
+                      insets.right + 20,
+                      insets.bottom + (back ? 36 : 112),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: children,
+                    ),
                   ),
                 ),
               ),
-            ),
           ],
         ),
       ),
@@ -161,10 +179,11 @@ class _GlassPage extends StatefulWidget {
   const _GlassPage({
     required this.title,
     required this.back,
+    required this.lazy,
     required this.children,
   });
   final String title;
-  final bool back;
+  final bool back, lazy;
   final List<Widget> children;
   @override
   State<_GlassPage> createState() => _GlassPageState();
@@ -179,8 +198,19 @@ class _PageTitles extends lg.GlassLargeTitleController {
 
 class _GlassPageState extends State<_GlassPage> {
   final titles = _PageTitles();
+  // Scrolling beyond the collapse range does not change either overlay.
+  final collapse = ValueNotifier<double>(0);
+  void syncCollapse() => collapse.value = titles.collapseProgress;
+  @override
+  void initState() {
+    super.initState();
+    titles.addListener(syncCollapse);
+  }
+
   @override
   void dispose() {
+    titles.removeListener(syncCollapse);
+    collapse.dispose();
     titles.dispose();
     super.dispose();
   }
@@ -220,28 +250,39 @@ class _GlassPageState extends State<_GlassPage> {
                       8,
                     ),
                   ),
-                  SliverToBoxAdapter(
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(
-                        minHeight: (bounds.maxHeight - reserved).clamp(
-                          0.0,
-                          double.infinity,
-                        ),
+                  if (widget.lazy)
+                    SliverPadding(
+                      padding: EdgeInsets.fromLTRB(
+                        inset.left + 20,
+                        12,
+                        inset.right + 20,
+                        inset.bottom + (widget.back ? 36 : 112),
                       ),
-                      child: Padding(
-                        padding: EdgeInsets.fromLTRB(
-                          inset.left + 20,
-                          12,
-                          inset.right + 20,
-                          inset.bottom + (widget.back ? 36 : 112),
+                      sliver: SliverList.list(children: widget.children),
+                    )
+                  else
+                    SliverToBoxAdapter(
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(
+                          minHeight: (bounds.maxHeight - reserved).clamp(
+                            0.0,
+                            double.infinity,
+                          ),
                         ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: widget.children,
+                        child: Padding(
+                          padding: EdgeInsets.fromLTRB(
+                            inset.left + 20,
+                            12,
+                            inset.right + 20,
+                            inset.bottom + (widget.back ? 36 : 112),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: widget.children,
+                          ),
                         ),
                       ),
                     ),
-                  ),
                 ],
               ),
               Positioned(
@@ -251,13 +292,13 @@ class _GlassPageState extends State<_GlassPage> {
                 height: reserved + 56,
                 child: IgnorePointer(
                   child: ListenableBuilder(
-                    listenable: titles,
+                    listenable: collapse,
                     builder: (context, child) {
                       final t = const Interval(
                         0,
                         .95,
                         curve: Curves.easeInOut,
-                      ).transform(titles.collapseProgress);
+                      ).transform(collapse.value);
                       if (t == 0) return const SizedBox.shrink();
                       final tint =
                           CupertinoTheme.brightnessOf(context) ==
@@ -303,9 +344,9 @@ class _GlassPageState extends State<_GlassPage> {
                   // Drive both directions from the same scroll position. The
                   // library's independent inline spring can outlive a reversal.
                   title: ListenableBuilder(
-                    listenable: titles,
+                    listenable: collapse,
                     builder: (context, child) {
-                      final progress = titles.collapseProgress;
+                      final progress = collapse.value;
                       final fade = const Interval(
                         .28,
                         .94,

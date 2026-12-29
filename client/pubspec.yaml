@@ -18,3 +18,11 @@ flutter:
   uses-material-design: true
   assets:
     - changes.md
+    - assets/mistral_07
+    - assets/aurora_18
+    - assets/metro_24
+    - assets/tide_31
+    - assets/ridge_42
+    - assets/dusk_58
+    - assets/pine_61
+    - assets/sand_75

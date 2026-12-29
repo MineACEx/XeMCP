@@ -4,6 +4,8 @@
 
 「发送通知」要求本机确认。审批历史只保留本机最近 200 次通知操作的时间和结果，支持按日期或结果搜索、清空。不会导入正式版的账号、设备或远程审批数据。版本页读取包内日志，无云更新。Android 使用应用私有偏好设置，Web 只提供界面预览。
 
+主题页提供三档液态玻璃质量和标签栏饱和度调节。点击预览背景即可循环切换八张照片，选择会保存在本机。[照片来源及许可](assets/README.md)
+
 ## Run
 
 Use Flutter with Dart 3.14.4 or later in the 3.x series, JDK 21 and an Android 13+ device. Run from this directory.

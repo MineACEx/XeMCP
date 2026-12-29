@@ -30,6 +30,7 @@ class Glass extends StatelessWidget {
       final theme = AppTheme.instance;
       if (!gaussianOnly && theme.liquid && strength > 0) {
         return lg.GlassContainer(
+          quality: glassOverride,
           shape: capsule
               ? const lg.LiquidRoundedSuperellipse(borderRadius: 100)
               : lg.LiquidRoundedRectangle(borderRadius: radius),
@@ -105,3 +106,20 @@ lg.LiquidGlassSettings sheetSettings(BuildContext context) {
   final settings = modalSettings(context);
   return settings.copyWith(blur: settings.frost.clamp(12.0, 18.0), frost: 0);
 }
+
+lg.LiquidGlassSettings capsuleSettings(BuildContext context) =>
+    glassSettings(context).copyWith(
+      thickness: 14,
+      frost: AppTheme.instance.blur * .08,
+      frostOpacity: .35,
+    );
+
+// Preserve each widget's original renderer at the default setting.
+lg.GlassQuality? get glassOverride => switch (AppTheme.instance.glassLevel) {
+  0 => lg.GlassQuality.standard,
+  2 => lg.GlassQuality.premium,
+  _ => null,
+};
+lg.GlassQuality get actionQuality => glassOverride ?? lg.GlassQuality.premium;
+bool get enhancedGlass =>
+    AppTheme.instance.liquid && AppTheme.instance.glassLevel == 2;

@@ -17,8 +17,70 @@ import '../core/app_locale.dart';
 import '../core/app_theme.dart';
 import 'widgets/inset_section.dart';
 
-class ThemePage extends StatelessWidget {
+class ThemePage extends StatefulWidget {
   const ThemePage({super.key});
+
+  // The warm-up and both theme variants must resolve the same cache key.
+  static const previewImage = ResizeImage(
+    AssetImage('assets/mistral_07'),
+    width: 1800,
+  );
+
+  @override
+  State<ThemePage> createState() => _ThemeState();
+  static const photos = [
+    ThemePage.previewImage,
+    ResizeImage(AssetImage('assets/aurora_18'), width: 1800),
+    ResizeImage(AssetImage('assets/metro_24'), width: 1800),
+    ResizeImage(AssetImage('assets/tide_31'), width: 1800),
+    ResizeImage(AssetImage('assets/ridge_42'), width: 1800),
+    ResizeImage(AssetImage('assets/dusk_58'), width: 1800),
+    ResizeImage(AssetImage('assets/pine_61'), width: 1800),
+    ResizeImage(AssetImage('assets/sand_75'), width: 1800),
+  ];
+  static int get currentPhoto {
+    final i = AppTheme.instance.previewPhoto;
+    return i >= 0 && i < photos.length ? i : 0;
+  }
+}
+
+class _ThemeState extends State<ThemePage> with SingleTickerProviderStateMixin {
+  late final commit = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 300),
+  );
+  int? pending;
+  static const photos = ThemePage.photos;
+  final photo = ValueNotifier<int>(ThemePage.currentPhoto);
+  void nextPhoto() {
+    photo.value = (photo.value + 1) % photos.length;
+    AppTheme.instance.setPreviewPhoto(photo.value);
+    final next = (photo.value + 1) % photos.length;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) precacheImage(photos[next], context);
+    });
+  }
+
+  Future<void> selectMaterial(int i) async {
+    setState(() => pending = i);
+    if (!MediaQuery.disableAnimationsOf(context)) {
+      try {
+        await commit.forward(from: 0).orCancel;
+      } on TickerCanceled {
+        return;
+      }
+    }
+    if (!mounted) return;
+    setState(() => pending = null);
+    AppTheme.instance.changeMaterial(i == 1);
+  }
+
+  @override
+  void dispose() {
+    photo.dispose();
+    commit.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -53,6 +115,8 @@ class ThemePage extends StatelessWidget {
                   Text(
                     max == 1
                         ? '${(value * 100).round()}%'
+                        : max == 300
+                        ? '${value.round()}%'
                         : value.round().toString(),
                     style: TextStyle(
                       color: checkColor,
@@ -82,10 +146,12 @@ class ThemePage extends StatelessWidget {
             _Appearance(mode: mode),
             const SizedBox(height: 22),
             lg.GlassSegmentedControl(
+              key: const ValueKey('material-choice'),
+              quality: theme.liquid ? glassOverride : null,
               height: 44,
               padding: const EdgeInsets.all(4),
-              selectedIndex: theme.liquid ? 1 : 0,
-              onSegmentSelected: (i) => theme.changeMaterial(i == 1),
+              selectedIndex: pending ?? (theme.liquid ? 1 : 0),
+              onSegmentSelected: selectMaterial,
               segments: [
                 lg.GlassSegment(label: tr(context, 'theme_classic')),
                 lg.GlassSegment(label: tr(context, 'theme_blur_section')),
@@ -97,8 +163,28 @@ class ThemePage extends StatelessWidget {
               clipper: ShapeBorderClipper(
                 shape: CardCorners.shape(context, classic: 22),
               ),
-              child: const _Preview(),
+              child: ValueListenableBuilder<int>(
+                valueListenable: photo,
+                builder: (_, i, _) => _Preview(photos[i], nextPhoto),
+              ),
             ),
+            if (theme.liquid) ...[
+              const SizedBox(height: 16),
+              SectionHeader(tr(context, 'glass_level')),
+              lg.GlassSegmentedControl(
+                key: const ValueKey('glass-level'),
+                quality: glassOverride,
+                height: 44,
+                padding: const EdgeInsets.all(4),
+                indicatorSettings: lensSettings,
+                selectedIndex: theme.glassLevel,
+                onSegmentSelected: theme.setGlassLevel,
+                segments: [
+                  for (final k in ['glass_low', 'glass_mid', 'glass_high'])
+                    lg.GlassSegment(label: tr(context, k)),
+                ],
+              ),
+            ],
             const SizedBox(height: 12),
             InsetCard(
               children: [
@@ -121,11 +207,20 @@ class ThemePage extends StatelessWidget {
                   1,
                   (v) => theme.previewGlass(theme.blur, v),
                 ),
+                if (theme.liquid)
+                  slider(
+                    tr(context, 'tab_sat'),
+                    theme.saturation * 100,
+                    300,
+                    (v) => theme.previewSaturation(v / 100),
+                  ),
                 CenteredActionRow(
                   label: tr(context, 'theme_restore'),
                   color: checkColor,
                   onTap: () {
                     if (theme.liquid) {
+                      theme.setGlassLevel(1);
+                      theme.previewSaturation(1.5);
                       theme.previewGlass(14, .32, .68);
                     } else {
                       theme.previewGlass(24, .72);
@@ -259,7 +354,9 @@ class ThemePage extends StatelessWidget {
 }
 
 class _Preview extends StatefulWidget {
-  const _Preview();
+  const _Preview(this.photo, this.next);
+  final ImageProvider photo;
+  final VoidCallback next;
   @override
   State<_Preview> createState() => _PreviewState();
 }
@@ -273,18 +370,27 @@ class _PreviewState extends State<_Preview> {
     child: Stack(
       fit: StackFit.expand,
       children: [
-        const DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: [Color(0xff3178bf), Color(0xffffbc65), Color(0xff7d4678)],
+        GestureDetector(
+          key: const ValueKey('cycle-photo'),
+          behavior: HitTestBehavior.opaque,
+          onTap: widget.next,
+          child: RepaintBoundary(
+            child: Image(
+              image: widget.photo,
+              fit: BoxFit.cover,
+              filterQuality: FilterQuality.medium,
+              gaplessPlayback: true,
+              excludeFromSemantics: true,
             ),
           ),
-          child: SizedBox.expand(),
         ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 12),
           child: ListenableBuilder(
-            listenable: AppTheme.instance.glassRevision,
+            listenable: Listenable.merge([
+              AppTheme.instance,
+              AppTheme.instance.glassRevision,
+            ]),
             builder: (context, _) {
               final modern = AppTheme.instance.liquid;
 
@@ -301,7 +407,7 @@ class _PreviewState extends State<_Preview> {
                       previewSearch: modern,
                       select: (v) => setState(() => index = v),
                       duration: const Duration(milliseconds: 240),
-                      showApprovalBadge: false,
+                      showApprovalBadge: AppTheme.instance.approvalBadge,
                     ),
                   ),
                   if (!modern) const SizedBox(width: 10),

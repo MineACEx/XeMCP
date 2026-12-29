@@ -1,0 +1,10 @@
+Theme preview photography ([Unsplash license](https://unsplash.com/license))
+
+- [aurora_18](https://images.unsplash.com/photo-1470770841072-f978cf4d019e)
+- [metro_24](https://images.unsplash.com/photo-1519501025264-65ba15a82390)
+- [tide_31](https://images.unsplash.com/photo-1507525428034-b723cf961d3e)
+- [ridge_42](https://images.unsplash.com/photo-1464822759023-fed622ff2c3b)
+- [dusk_58](https://images.unsplash.com/photo-1477959858617-67f85cf4f1df)
+- [pine_61](https://images.unsplash.com/photo-1441974231531-c6227db76b6e)
+- [sand_75](https://images.unsplash.com/photo-1509316785289-025f5b846b35)
+- [mistral_07](https://images.unsplash.com/photo-1502602898657-3e91760cbb34)

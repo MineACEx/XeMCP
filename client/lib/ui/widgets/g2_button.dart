@@ -1,3 +1,4 @@
+import 'glass.dart';
 import 'button_hold.dart';
 import 'type_weight.dart';
 import 'palette.dart';
@@ -101,18 +102,22 @@ class GlassPrimaryAction extends StatelessWidget {
     final button = ButtonHold(
       enabled: enabled,
       child: lg.GlassButton.custom(
+        useOwnLayer: true,
+        quality: actionQuality,
+        settings: capsuleSettings(context),
         width: double.infinity,
         height: height,
         shape: lg.LiquidRoundedSuperellipse(borderRadius: height / 2),
         style: lg.GlassButtonStyle.prominent,
         tintColor: enabled || loading
-            ? destructive
-                  ? actionTone(
-                      context,
-                      const Color(0xFFFF7977),
-                      const Color(0xFFFF6967),
-                    )
-                  : CupertinoColors.activeBlue.resolveFrom(context)
+            ? (destructive
+                      ? actionTone(
+                          context,
+                          const Color(0xFFFF7977),
+                          const Color(0xFFFF6967),
+                        )
+                      : CupertinoColors.activeBlue.resolveFrom(context))
+                  .withValues(alpha: .73)
             : null,
         enabled: enabled,
         onTap: () {
@@ -189,6 +194,7 @@ class RoundGlassAction extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(2),
         child: lg.GlassButton.custom(
+          quality: glassOverride,
           width: 40,
           height: 40,
           shape: const lg.LiquidOval(),

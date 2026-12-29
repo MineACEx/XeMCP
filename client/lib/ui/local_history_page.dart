@@ -119,75 +119,35 @@ class _HistoryState extends State<LocalHistoryPage> {
           child: SafeArea(
             top: false,
             child: CardCorners.isModern(context)
-                ? ListenableBuilder(
-                    listenable: Listenable.merge([focus, input]),
-                    builder: (context, _) {
-                      final ink = CupertinoColors.label.resolveFrom(context);
-                      final active = focus.hasFocus;
-                      return TextFieldTapRegion(
-                        child: TweenAnimationBuilder<double>(
-                          tween: Tween(end: active ? 1 : 0),
-                          duration: MediaQuery.disableAnimationsOf(context)
-                              ? Duration.zero
-                              : Duration(milliseconds: active ? 340 : 260),
-                          curve: const Cubic(.22, .72, .16, 1),
-                          builder: (context, t, _) => lg.LiquidGlassLayer(
-                            settings: glassSettings(context),
-                            child: lg.LiquidGlassBlendGroup(
-                              blend: 18 * (1 - t),
-                              child: SizedBox(
-                                height: 50,
-                                child: Stack(
-                                  alignment: Alignment.centerRight,
-                                  children: [
-                                    if (t > 0)
-                                      Positioned(
-                                        right: 24 * (1 - t),
-                                        child: IgnorePointer(
-                                          ignoring: !active,
-                                          child: Transform.scale(
-                                            scale: .42 + .58 * t,
-                                            child: lg.GlassButton.custom(
-                                              width: 50,
-                                              height: 50,
-                                              shape: const lg.LiquidOval(),
-                                              label: tr(context, '取消搜索'),
-                                              onTap: () {
-                                                input.clear();
-                                                search('');
-                                                focus.unfocus();
-                                              },
-                                              child: Icon(
-                                                CupertinoIcons.xmark,
-                                                size: 22,
-                                                color: ink,
-                                              ),
-                                            ),
-                                          ),
-                                        ),
-                                      ),
-                                    Positioned(
-                                      key: const ValueKey("search-field"),
-                                      left: 0,
-                                      right: 60 * t,
-                                      child: lg.GlassSearchBar(
-                                        controller: input,
-                                        focusNode: focus,
-                                        placeholder: hint,
-                                        onChanged: search,
-                                        height: 50,
-                                        searchIconColor: ink,
-                                        clearIconColor: ink,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ),
-                          ),
+                ? lg.LiquidGlassLayer(
+                    settings: glassSettings(context),
+                    child: lg.LiquidGlassBlendGroup(
+                      child: lg.GlassSearchBar(
+                        key: const ValueKey('search-field'),
+                        quality: glassOverride,
+                        controller: input,
+                        focusNode: focus,
+                        placeholder: hint,
+                        onChanged: search,
+                        height: 50,
+                        searchIconColor: CupertinoColors.label.resolveFrom(
+                          context,
                         ),
-                      );
-                    },
+                        clearIconColor: CupertinoColors.label.resolveFrom(
+                          context,
+                        ),
+                        showsCancelButton: true,
+                        cancelButtonColor: CupertinoColors.label.resolveFrom(
+                          context,
+                        ),
+                        cancelButtonSemanticLabel: tr(context, '取消搜索'),
+                        onCancel: () {
+                          input.clear();
+                          search('');
+                          focus.unfocus();
+                        },
+                      ),
+                    ),
                   )
                 : CupertinoSearchTextField(
                     placeholder: hint,

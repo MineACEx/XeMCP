@@ -42,8 +42,8 @@ class CapsuleControl extends StatelessWidget {
         child: Center(
           child: toggle
               ? lg.GlassSwitch(
+                  quality: glassOverride,
                   value: value > .5,
-                  settings: lensSettings,
                   useOwnLayer: true,
                   onChanged: (v) {
                     onChanged(v ? 1 : 0);
@@ -51,6 +51,7 @@ class CapsuleControl extends StatelessWidget {
                   },
                 )
               : lg.GlassSlider(
+                  quality: glassOverride,
                   value: value,
                   max: max,
                   divisions: divisions,

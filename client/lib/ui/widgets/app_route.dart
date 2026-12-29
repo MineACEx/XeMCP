@@ -17,6 +17,10 @@ import 'package:flutter/services.dart' show PredictiveBackEvent, SwipeEdge;
 class AppRoute<T> extends CupertinoPageRoute<T> {
   AppRoute({required super.builder, super.settings});
 
+  // The public proxy animation may be completed while the route is offstage
+  // for its first layout. Observe the actual transition for deferred work.
+  Animation<double>? get entrance => controller?.view;
+
   @override
   Duration get transitionDuration => const Duration(milliseconds: 320);
   @override
@@ -116,7 +120,7 @@ class _FloatingPage extends StatelessWidget {
         ),
         child: AnimatedBuilder(
           animation: motion,
-          child: child,
+          child: RepaintBoundary(child: child),
           builder: (context, content) {
             final reveal = Curves.easeOut.transform(
               ((1 - motion.value) * 12).clamp(0.0, 1.0),

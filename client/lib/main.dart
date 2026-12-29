@@ -17,7 +17,7 @@ Future<void> main() async {
   final onboarded = await NativeBridge.getPref('welcome') == 'true';
   runApp(
     ListenableBuilder(
-      listenable: Listenable.merge([theme, theme.glassRevision, locale]),
+      listenable: Listenable.merge([theme, locale]),
       builder: (context, _) => LocaleScope(
         locale: locale,
         child: CupertinoApp(

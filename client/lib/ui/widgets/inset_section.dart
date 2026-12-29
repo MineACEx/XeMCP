@@ -6,6 +6,31 @@ import 'package:cupertino_ui/cupertino_ui.dart';
 
 import 'g2_shape.dart';
 
+double _sectionInset(BuildContext context) =>
+    CardCorners.isModern(context) ? 18 : 4;
+
+class SectionNote extends StatelessWidget {
+  const SectionNote(this.text, {super.key, this.bottom = 0});
+  final String text;
+  final double bottom;
+  @override
+  Widget build(BuildContext context) {
+    final inset = _sectionInset(context);
+    return Padding(
+      padding: EdgeInsetsDirectional.fromSTEB(inset, 7, inset, bottom),
+      child: Text(
+        text,
+        textAlign: TextAlign.start,
+        style: TextStyle(
+          fontSize: 13,
+          height: 1.35,
+          color: CupertinoColors.secondaryLabel.resolveFrom(context),
+        ).withAppWeight(context),
+      ),
+    );
+  }
+}
+
 class SectionHeader extends StatelessWidget {
   const SectionHeader(this.title, {super.key});
 
@@ -14,9 +39,10 @@ class SectionHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: CardCorners.isModern(context)
-          ? const EdgeInsetsDirectional.only(start: 18, bottom: 7)
-          : const EdgeInsets.only(left: 4, bottom: 7),
+      padding: EdgeInsetsDirectional.only(
+        start: _sectionInset(context),
+        bottom: 7,
+      ),
       child: Text(
         title,
         style: TextStyle(
@@ -36,7 +62,8 @@ class _SingleSetting extends InheritedWidget {
 }
 
 class InsetCard extends StatelessWidget {
-  const InsetCard({super.key, required this.children});
+  const InsetCard({super.key, required this.children, this.pillShape = false});
+  final bool pillShape;
 
   final List<Widget> children;
 
@@ -47,7 +74,7 @@ class InsetCard extends StatelessWidget {
     // A single content panel may contain paragraphs or custom layouts.
     // Restrict semicircular ends to actual one-row cards.
     final pill =
-        CardCorners.isModern(context) &&
+        (pillShape || CardCorners.isModern(context)) &&
         children.length == 1 &&
         (children.single is SettingRow ||
             children.single is CenteredActionRow ||
@@ -90,20 +117,7 @@ class InsetCard extends StatelessWidget {
     if (note == null || note.trim().isEmpty) return card;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        card,
-        Padding(
-          padding: const EdgeInsets.fromLTRB(18, 7, 18, 0),
-          child: Text(
-            note,
-            style: TextStyle(
-              fontSize: 13,
-              height: 1.35,
-              color: CupertinoColors.secondaryLabel.resolveFrom(context),
-            ).withAppWeight(context),
-          ),
-        ),
-      ],
+      children: [card, SectionNote(note)],
     );
   }
 }
@@ -114,6 +128,7 @@ class InfoRow extends StatelessWidget {
     required this.label,
     required this.value,
     this.mono = false,
+    this.fullValue = false,
     this.boldLabel = false,
     this.bold = false,
     this.valueColor,
@@ -121,7 +136,7 @@ class InfoRow extends StatelessWidget {
 
   final String label;
   final String value;
-  final bool mono, bold, boldLabel;
+  final bool mono, bold, boldLabel, fullValue;
   final Color? valueColor;
 
   @override
@@ -146,8 +161,11 @@ class InfoRow extends StatelessWidget {
             child: Text(
               value,
               textAlign: TextAlign.end,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
+              maxLines: fullValue ? null : 2,
+              textDirection: fullValue ? TextDirection.ltr : null,
+              overflow: fullValue
+                  ? TextOverflow.visible
+                  : TextOverflow.ellipsis,
               style: TextStyle(
                 fontSize: mono ? 12 : 15,
                 fontWeight: bold ? FontWeight.bold : null,
@@ -341,12 +359,14 @@ class CenteredActionRow extends StatelessWidget {
     required this.color,
     this.onTap,
     this.busy = false,
+    this.trailing,
   });
 
   final String label;
   final Color color;
   final VoidCallback? onTap;
   final bool busy;
+  final Widget? trailing;
 
   @override
   Widget build(BuildContext context) {
@@ -355,13 +375,25 @@ class CenteredActionRow extends StatelessWidget {
       child: Center(
         child: busy
             ? CupertinoActivityIndicator(radius: 9, color: color)
-            : Text(
-                label,
-                style: TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w500,
-                  color: color,
-                ).withAppWeight(context),
+            : Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Flexible(
+                    child: Text(
+                      label,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w500,
+                        color: color,
+                      ).withAppWeight(context),
+                    ),
+                  ),
+                  if (trailing != null) ...[
+                    const SizedBox(width: 8),
+                    trailing!,
+                  ],
+                ],
               ),
       ),
     );

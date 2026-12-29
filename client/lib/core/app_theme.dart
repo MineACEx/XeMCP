@@ -44,6 +44,21 @@ class AppTheme extends ChangeNotifier {
     await NativeBridge.setPref('approval_badge_v1', enabled ? '1' : '0');
   }
 
+  int previewPhoto = 0;
+  Future<void> setPreviewPhoto(int index) async {
+    previewPhoto = index;
+    await NativeBridge.setPref('preview_photo_v1', '$index');
+  }
+
+  int glassLevel = 1;
+  Future<void> setGlassLevel(int level) async {
+    if (level < 0 || level > 2 || level == glassLevel) return;
+    glassLevel = level;
+    glassRevision.value++;
+    notifyListeners();
+    await NativeBridge.setPref('glass_level_v1', '$level');
+  }
+
   final glassRevision = ValueNotifier<int>(0);
   bool liquid = true;
   double _classicBlur = 24,
@@ -67,6 +82,11 @@ class AppTheme extends ChangeNotifier {
   double blur = 14;
   double alpha = .32;
   double refraction = .68;
+  double saturation = 1.5;
+  void previewSaturation(double value) {
+    saturation = value.clamp(0, 3);
+    glassRevision.value++;
+  }
 
   void previewGlass(double sigma, double opacity, [double? bend]) {
     blur = sigma.clamp(0.0, 100.0);
@@ -84,12 +104,20 @@ class AppTheme extends ChangeNotifier {
 
   Future<void> saveGlass() => NativeBridge.setPref(
     'glass_v1',
-    '$_liquidBlur,$_liquidAlpha,$refraction,$_classicBlur,$_classicAlpha,${liquid ? 1 : 0}',
+    '$_liquidBlur,$_liquidAlpha,$refraction,$_classicBlur,$_classicAlpha,${liquid ? 1 : 0},$saturation',
   );
 
   String get mode => _mode;
 
   Future<void> load() async {
+    previewPhoto =
+        int.tryParse(await NativeBridge.getPref('preview_photo_v1') ?? '') ?? 0;
+    final savedLevel = int.tryParse(
+      await NativeBridge.getPref('glass_level_v1') ?? '',
+    );
+    glassLevel = savedLevel != null && savedLevel >= 0 && savedLevel <= 2
+        ? savedLevel
+        : 1;
     final storedWeight = int.tryParse(
       await NativeBridge.getPref('font_weight_v1') ?? '',
     );
@@ -108,12 +136,14 @@ class AppTheme extends ChangeNotifier {
           sigma.isFinite &&
           opacity != null &&
           opacity.isFinite) {
+        final sat = parts.length > 6 ? double.tryParse(parts[6]) : null;
+        saturation = sat != null && sat.isFinite ? sat.clamp(0, 3) : 1.5;
         final bend = parts.length > 2 ? double.tryParse(parts[2]) : null;
         if (parts.length == 2) {
           _classicBlur = sigma.clamp(0.0, 100.0);
           _classicAlpha = opacity;
         }
-        if (parts.length == 6) {
+        if (parts.length >= 6) {
           _classicBlur = (double.tryParse(parts[3]) ?? 24).clamp(0.0, 100.0);
           _classicAlpha = (double.tryParse(parts[4]) ?? .72).clamp(0.0, 1.0);
         }
@@ -123,7 +153,7 @@ class AppTheme extends ChangeNotifier {
           opacity,
           bend != null && bend.isFinite ? bend : .68,
         );
-        if (parts.length == 6 && parts[5] == '0') {
+        if (parts.length >= 6 && parts[5] == '0') {
           liquid = false;
           previewGlass(_classicBlur, _classicAlpha);
         }
