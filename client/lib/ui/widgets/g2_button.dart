@@ -95,7 +95,11 @@ class GlassPrimaryAction extends StatelessWidget {
   Widget build(BuildContext context) {
     final enabled = onPressed != null && !loading;
     final ink = destructive && (enabled || loading)
-        ? const Color(0xFF63030C)
+        ? actionTone(
+            context,
+            const Color(0xFFFF7070),
+            const Color(0xFFFF8A8A),
+          )
         : enabled || loading
         ? blueButtonInk(context)
         : actionTone(context, const Color(0xFF666670), const Color(0xFFB5B5BE));
@@ -110,14 +114,11 @@ class GlassPrimaryAction extends StatelessWidget {
         shape: lg.LiquidRoundedSuperellipse(borderRadius: height / 2),
         style: lg.GlassButtonStyle.prominent,
         tintColor: enabled || loading
-            ? (destructive
-                      ? actionTone(
-                          context,
-                          const Color(0xFFFF7977),
-                          const Color(0xFFFF6967),
-                        )
-                      : CupertinoColors.activeBlue.resolveFrom(context))
-                  .withValues(alpha: .73)
+            ? destructive
+                  ? const Color(0x00000000)
+                  : CupertinoColors.activeBlue
+                        .resolveFrom(context)
+                        .withValues(alpha: .73)
             : null,
         enabled: enabled,
         onTap: () {
