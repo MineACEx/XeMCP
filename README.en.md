@@ -19,13 +19,36 @@
   <a href="LICENSE.md"><img alt="Apache License 2.0" src="docs/badges/license.svg"></a>
 </p>
 
-## Connect your first client
+## Choose an edition
 
-1. Install XeMCP and sign in. Open the device card on the home screen. Under **MCP connection**, check that the relay is connected and copy the entire endpoint.
-2. Add a remote **Streamable HTTP** MCP server in your AI client. Paste the endpoint and choose **Bearer** authentication. Enter the client token in the credentials field. Rotating a token affects other clients using it.
-3. Ask “How much battery is left, and is my phone charging?” Review the client name and requested action on the phone before approving any pairing or operation.
+Use the [signed Android app](https://github.com/MineACEx/XeMCP/releases/latest) for remote access. [XeMCP Local](client/) runs without an account or server and provides no remote MCP endpoint.
 
-You can attach [SKILL.md](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/xemcp/SKILL.md?download=1) to a conversation or import the ZIP into a compatible client. The guide does not establish a connection or grant access. The included skill is in Chinese.
+## Connect Muse, WorkBuddy or another client
+
+Look for **Connectors**. A menu called “Cloud MCP” is unnecessary. Check that your client can reach a custom HTTPS endpoint, send a Bearer token from secure storage and retain the MCP session.
+
+| Client | Where to start |
+| :-- | :-- |
+| **Muse (Meta AI)** | [Meta describes custom connectors](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/). Ask Muse to create one using the prompt below. Check the available authentication options before sharing any credentials. |
+| **WorkBuddy** | In [connector management](https://www.workbuddy.ai/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector), look for **Custom connector**. Check for remote HTTP and authorization headers. The [developer configuration](https://open.workbuddy.cn/docs/connector) may expose options your interface lacks. |
+| **Other clients** | Look for Streamable HTTP with Bearer authentication or secure injection of the Authorization header. |
+
+> Can you create a custom connector for XeMCP, send MCP requests to a custom HTTPS endpoint, store a Bearer token securely and reuse Mcp-Session-Id? Tell me which features are available and where to enter credentials. Do not ask for secrets in chat or perform any phone actions.
+
+<details>
+<summary><strong>What if the client only accepts skills or local commands?</strong></summary>
+
+The Chinese [SKILL.md](xemcp/SKILL.md) and [ZIP](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/xemcp-skill.zip) explain the tools. Importing them grants no network access or pairing. A local stdio command field cannot run an HTTPS URL. Choose a compatible client or implement a connector that securely handles credentials and sessions. Never put tokens in chat, URLs or shared configuration.
+
+</details>
+
+## Verify the first connection
+
+1. Sign in to the Android app. Open **This device → MCP connection**, check the relay and copy the entire endpoint.
+2. Paste it into the connector’s server URL field. Choose `Streamable HTTP`. In a dedicated `Bearer` field, enter only the client token. Rotating it affects other clients.
+3. Ask for a read-only `get_status` call. Review any pairing request on the phone. Verify the model and Android version in the response. Listing tools alone does not verify the phone connection.
+
+Then try “How much battery is left, and is my phone charging?” See [connection diagnostics in Chinese](xemcp/SKILL.md#连接诊断) for authentication, session and pairing errors.
 
 ## On the phone
 

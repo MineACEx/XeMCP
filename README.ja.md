@@ -19,13 +19,36 @@
   <a href="LICENSE.md"><img alt="Apache License 2.0" src="docs/badges/license.svg"></a>
 </p>
 
-## 接続方法
+## バージョンを選ぶ
 
-1. XeMCP にログインし、ホーム画面の端末カードを開きます。MCP の中継接続を確認し、エンドポイント全体をコピーします。
-2. AI クライアントにリモート MCP サーバーを追加します。接続方式は **Streamable HTTP**、認証は **Bearer** を選び、専用の認証欄にクライアントトークンを入力します。再発行すると、同じトークンを使う他の接続にも影響します。
-3. 「スマホの電池残量と充電状態を教えて」と尋ねます。承認画面ではクライアント名と操作内容を確認してください。
+AI から端末に接続するには[正式版 APK](https://github.com/MineACEx/XeMCP/releases/latest) を使います。[XeMCP Local](client/) はアカウントもサーバーも不要で、リモート MCP の接続先は提供しません。
 
-[SKILL.md](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/xemcp/SKILL.md?download=1) を AI に添付するか、対応クライアントに ZIP をインポートできます。スキルは中国語の操作ガイドです。接続設定と認証は別途必要です。
+## Muse と WorkBuddy での接続
+
+「クラウド MCP」というメニューを探す必要はありません。**コネクター**で任意の HTTPS 接続先を指定できるか、Bearer トークンを安全に扱えるか、セッションを維持できるかを確認します。
+
+| クライアント | 確認方法 |
+| :-- | :-- |
+| **Muse（Meta AI）** | [Meta の案内](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)に従い、下の文例でカスタムコネクターの作成を依頼します。 |
+| **WorkBuddy** | [コネクター管理画面](https://www.workbuddy.ai/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector)の右上でカスタムコネクターを探し、リモート HTTP と認証ヘッダーを設定できるか確認します。[開発者向け設定](https://open.workbuddy.cn/docs/connector)のすべてが画面に表示されるとは限りません。 |
+| **その他** | Streamable HTTP と Bearer 認証、または安全な Authorization ヘッダーの設定に対応しているか確認します。 |
+
+> XeMCP 用のカスタムコネクターを作り、指定した HTTPS 接続先に MCP リクエストを送り、Bearer トークンを安全に保存して Mcp-Session-Id を再利用できますか？ 対応状況と認証情報の入力場所を教えてください。チャットでトークンを求めたり、端末を操作したりしないでください。
+
+<details>
+<summary><strong>スキルやローカルコマンドしか使えない場合</strong></summary>
+
+中国語の [SKILL.md](xemcp/SKILL.md) と [ZIP](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/xemcp-skill.zip) は操作ガイドです。読み込んでも通信権限の付与やペアリングは行われません。ローカルの stdio コマンド欄には HTTPS の URL を入力できません。対応クライアントを使うか、認証情報とセッションを安全に管理できるコネクターを用意してください。トークンはチャットや URL、共有設定に書き込まないでください。
+
+</details>
+
+## 初回接続の確認
+
+1. 正式版にログインし、ホーム画面の端末カードから MCP 接続を開きます。中継サービスへの接続を確認し、エンドポイント全体をコピーします。
+2. コネクターの接続先に貼り付け、`Streamable HTTP` を選びます。`Bearer` 専用欄にはクライアントトークンだけを入力します。再発行すると他の接続にも影響します。
+3. AI に読み取り専用の `get_status` を依頼し、端末にペアリング要求が届いたら接続元を確認します。機種名と Android バージョンが返ることを確認してください。ツール一覧だけでは端末の応答を確認できません。
+
+接続できたら「電池残量と充電状態を教えて」と聞いてみてください。認証や接続に失敗した場合は[接続診断（中国語）](xemcp/SKILL.md#连接诊断)を参照してください。
 
 ## 端末での管理
 
