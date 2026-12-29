@@ -1,3 +1,4 @@
+import 'package:xe_mcp/core/native_bridge.dart';
 import 'package:xe_mcp/ui/widgets/inset_section.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -14,6 +15,10 @@ void main() {
     t.view.physicalSize = const Size(360, 800);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
+    t.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      NativeBridge.channel,
+      (call) async => null,
+    );
     final l = AppLocale.instance;
     AppTheme.instance.previewWeight(400);
     for (final lang in kAppLanguages) {

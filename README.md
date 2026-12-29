@@ -33,7 +33,7 @@
 
 ## 仓库范围
 
-这里提供签名安装包、[多语言首页公告](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新日志和 AI 使用指南。 [开源客户端组件](client/)包含引导动画、主题与材质、底部导航、页面手势、16 种语言和本地校验。示例无需登录，跳过引导即可体验主题页。服务端和联网功能未公开。
+这里提供签名安装包、[多语言首页公告](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新日志和 AI 使用指南。 [XeMCP Local 开源客户端](client/)可独立编译，支持本机设备与电池信息、内存和存储查询、权限设置、通知确认、审批历史搜索和主题偏好保存。另含独立 Rust 设备名处理库。正式版账号、云端中继及服务端实现未公开。
 
 [反馈问题](https://github.com/MineACEx/XeMCP/issues/new) 时请附 Android 版本、XeMCP 版本和复现步骤。提交前请先阅读[安全说明](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)。
 

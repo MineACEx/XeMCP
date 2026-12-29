@@ -27,7 +27,7 @@ AI クライアントで Android 端末のバッテリー残量や空き容量�
 
 ## 公開範囲
 
-現在は署名済み APK、[お知らせ](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新履歴、利用ガイドを配布しています。 [公開クライアント部品](client/)には、初回案内、テーマ、ガラス効果、ナビゲーション、ジェスチャー、16 言語の翻訳と入力検証が含まれます。案内をスキップすると、ログインせずにテーマ設定を試せます。サーバーと通信処理は非公開です。
+現在は署名済み APK、[お知らせ](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新履歴、利用ガイドを配布しています。 [XeMCP Local](client/) は単独でビルドできる Android クライアントです。端末情報、権限設定、通知の承認、履歴検索、テーマ保存に対応し、端末名を処理する Rust ライブラリも公開しています。アカウント、リレー、サーバーの実装は非公開です。
 
 [不具合報告](https://github.com/MineACEx/XeMCP/issues/new)には Android と XeMCP のバージョン、再現手順を記載してください。[安全上の注意](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)もご確認ください。
 

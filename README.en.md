@@ -27,7 +27,7 @@ You can attach [SKILL.md](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/
 
 ## Repository scope
 
-This repository distributes signed builds, [localized announcements](https://github.com/MineACEx/XeMCP/blob/main/news.json), release notes and client guidance. [Open client components](client/) include onboarding, themes, glass effects, navigation, gestures, 16 languages and local validation. Skip onboarding to explore the theme demo without signing in. Server and network integration code remain private.
+This repository distributes signed builds, [localized announcements](https://github.com/MineACEx/XeMCP/blob/main/news.json), release notes and client guidance. [XeMCP Local](client/) is a standalone Android client with device metrics, permission settings, notification decisions, searchable history and persistent appearance preferences. It includes a separate Rust device-name library. Account, relay and backend code remain private.
 
 For [bug reports](https://github.com/MineACEx/XeMCP/issues/new), include the Android and XeMCP versions and steps to reproduce. Read [security guidance](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md) before sharing logs.
 

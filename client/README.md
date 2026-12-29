@@ -1,24 +1,29 @@
-# XeMCP · Flutter client components
+# XeMCP Local
 
-独立演示从引导页进入主题设置，支持切换材质、调节字重、预览底部导航。可在本地运行，无需账号或服务器。偏好保存在内存中，重启后重置。示例使用 Cupertino 图标和渐变背景代替正式版图片资源。
+无需账号或服务器的 Android 本机客户端，包名为 `org.xemcp.offline`，可与正式版共存。首次引导后进入设备首页。内存与存储显示已用量和总量，返回应用时刷新。权限行打开系统设置，找不到厂商自启动入口时回退到应用详情。系统权限始终由用户决定。
 
-The demo opens onboarding and then Theme settings. It uses in-memory preferences, Cupertino icons and a gradient preview. It contains no authentication, relay, native device access or release tooling.
+「发送通知」要求本机确认。审批历史只保留本机最近 200 次通知操作的时间和结果，支持按日期或结果搜索、清空。不会导入正式版的账号、设备或远程审批数据。版本页读取包内日志，无云更新。Android 使用应用私有偏好设置，Web 只提供界面预览。
 
 ## Run
 
-Use Flutter with Dart 3.14.4 or later in the 3.x series. From this directory run the following commands.
+Use Flutter with Dart 3.14.4 or later in the 3.x series, JDK 21 and an Android 13+ device. Run from this directory.
 
 ```sh
 flutter pub get
-flutter analyze lib test
+dart analyze lib test
 flutter test
-flutter run -d chrome
+flutter build apk --debug
+flutter run
 ```
 
-For Android, generate a local host in a disposable copy with `flutter create --platforms=android --project-name xe_mcp .` and run `flutter run`. Keep generated platform files out of contributions.
+The Android app reads local device, battery, display, memory, storage, audio, network type and power data. Returning from system settings refreshes the snapshot. To try the confirmation flow, enable notifications in system settings, choose Send notification, then allow or deny it. Search local history by date or result. No account, relay service or production signing files are required. Debug builds use Flutter's local debug key. Release signing is not configured.
+
+Use `flutter run -d chrome` for the UI preview with in-memory preferences. Native features require Android. The standalone [Rust library](rust/src/lib.rs) normalizes device names and generates aliases. It is independent of the Android build. Test with `cargo test --manifest-path rust/Cargo.toml`.
 
 ## Source map
 
+- [Dashboard](lib/ui/local_home.dart) and [Android implementation](android/app/src/main/kotlin/org/xemcp/offline/MainActivity.kt)
+- [Local history](lib/core/local_history.dart), [search](lib/ui/local_history_page.dart) and [offline release notes](lib/ui/update_page.dart)
 - [Theme controls](lib/ui/theme_page.dart) and [tab strip](lib/ui/main_shell.dart)
 - [Onboarding](lib/ui/onboarding_screen.dart) and [shared widgets](lib/ui/widgets/)
 - [Localization, preferences and input validation](lib/core/)

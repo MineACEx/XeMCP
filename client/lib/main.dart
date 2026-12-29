@@ -1,6 +1,8 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 
 import 'core/app_locale.dart';
+import 'core/native_bridge.dart';
+import 'ui/local_home.dart';
 import 'core/app_theme.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/widgets/type_weight.dart';
@@ -11,6 +13,8 @@ Future<void> main() async {
   final theme = AppTheme.instance;
   final locale = AppLocale.instance;
   await locale.load();
+  await theme.load();
+  final onboarded = await NativeBridge.getPref('welcome') == 'true';
   runApp(
     ListenableBuilder(
       listenable: Listenable.merge([theme, theme.glassRevision, locale]),
@@ -31,7 +35,7 @@ Future<void> main() async {
               child: CardCorners(liquid: theme.liquid, child: child!),
             ),
           ),
-          home: const OnboardingScreen(),
+          home: onboarded ? const LocalHome() : const OnboardingScreen(),
         ),
       ),
     ),

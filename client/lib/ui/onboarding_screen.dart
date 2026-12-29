@@ -10,7 +10,7 @@ import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../core/native_bridge.dart';
-import 'theme_page.dart';
+import 'local_home.dart';
 import 'widgets/g2_button.dart';
 import 'widgets/g2_shape.dart';
 import 'widgets/app_route.dart';
@@ -19,7 +19,7 @@ class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key, this.onFinished});
 
   /// When provided, called instead of persisting the flag and replacing the
-  /// route with [ThemePage].
+  /// route with [LocalHome].
   final VoidCallback? onFinished;
 
   @override
@@ -66,7 +66,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     // Fire-and-forget: navigation must not wait on the platform channel.
     unawaited(NativeBridge.setOnboardingDone(true));
     Navigator.of(context).pushAndRemoveUntil(
-      AppRoute<void>(builder: (_) => const ThemePage()),
+      AppRoute<void>(builder: (_) => const LocalHome()),
       (route) => false,
     );
   }
