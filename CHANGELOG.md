@@ -2,6 +2,8 @@
 
 ### 简体中文
 
+- 提前解码主题预览图，减少首次进入主题设置时的卡顿，保留原有清晰度和动画。
+
 - 网络设置增加副标题，令牌操作根据有效期区分生成与替换，更新控制端空列表图标。
 - 首页按需加载卡片，减少标题栏重复刷新。
 
@@ -23,6 +25,8 @@
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- Preload the theme preview to reduce stutter on first entry without changing image resolution or animations.
 
 - Added a network settings subtitle, distinct actions for new and existing tokens, and a new empty controller list icon.
 - Home cards now render on demand, with fewer header rebuilds while scrolling.
