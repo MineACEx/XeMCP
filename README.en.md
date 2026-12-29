@@ -40,4 +40,5 @@ This grant excludes the current APK and unpublished client and server code. Thir
 ### Contributors
 
 - [MineACEx](https://github.com/MineACEx)
-- OpenAI Codex & DeepSeek · AI-assisted development
+- [ChatGPT](https://chatgpt.com/) · AI-assisted development
+- [DeepSeek](https://www.deepseek.com/) · AI-assisted development
