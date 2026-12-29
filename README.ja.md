@@ -27,12 +27,17 @@ AI クライアントで Android 端末のバッテリー残量や空き容量�
 
 ## 公開範囲
 
-現在は署名済み APK、[お知らせ](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新履歴、利用ガイドを配布しています。将来はサーバーに依存しないクライアント機能の一部を公開する予定です。現時点でアプリとサーバーのソースコードは公開していません。公開範囲はこのリポジトリでお知らせします。
+現在は署名済み APK、[お知らせ](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新履歴、利用ガイドを配布しています。 [公開クライアント部品](client/)には、初回案内、テーマ、ガラス効果、ナビゲーション、ジェスチャー、16 言語の翻訳と入力検証が含まれます。案内をスキップすると、ログインせずにテーマ設定を試せます。サーバーと通信処理は非公開です。
 
 [不具合報告](https://github.com/MineACEx/XeMCP/issues/new)には Android と XeMCP のバージョン、再現手順を記載してください。[安全上の注意](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)もご確認ください。
 
 ## ライセンス
 
-このリポジトリ独自の文書、お知らせ、AI スキルには **Apache License 2.0** を適用します。今後、同ライセンスの適用を明示して公開するクライアントコンポーネントにも適用します。
+公開した独自のクライアント部品、文書、お知らせ、AI スキルには **Apache License 2.0** を適用します。
 
 現在配布している APK と未公開のクライアントおよびサーバーのコードは対象外です。第三者の著作物にはそれぞれのライセンスが適用されます。
+
+### Contributors
+
+- [MineACEx](https://github.com/MineACEx)
+- OpenAI Codex & DeepSeek · AI-assisted development

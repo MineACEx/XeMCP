@@ -2,7 +2,10 @@
 
 ### 简体中文
 
-- 主题设置新增五档字体粗细，支持 16 种语言。
+- 登录与注册输入区采用 30 dp 平滑圆角，右上角仅保留图标本体。
+- 修复关于页等信息行的文字对齐和检查更新按钮的加载动画。
+
+- 主题设置新增连续字重调节，支持 16 种语言。
 - 优化胶囊按钮与卡片的平滑圆角。按住操作按钮拖动时，页面保持静止。
 - 补充修改系统设置权限声明，改进自启动设置入口。
 
@@ -13,7 +16,10 @@
 
 ### English
 
-- Choose from five font weights across 16 languages in Theme settings.
+- Updated sign-in and registration with smooth 30 dp corners and a standalone logo.
+- Restored trailing alignment in information rows and the update button spinner.
+
+- Adjust font weight continuously across 16 languages in Theme settings.
 - Smoother button and card corners. Dragging a held action button keeps the page still.
 - Added the system settings permission declaration and improved access to auto-start settings.
 

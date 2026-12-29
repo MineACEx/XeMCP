@@ -27,12 +27,17 @@ You can attach [SKILL.md](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/
 
 ## Repository scope
 
-This repository distributes signed builds, [localized announcements](https://github.com/MineACEx/XeMCP/blob/main/news.json), release notes and client guidance. We plan to publish selected client components that work independently of the server. No application or server source is published here yet. The scope will be announced here.
+This repository distributes signed builds, [localized announcements](https://github.com/MineACEx/XeMCP/blob/main/news.json), release notes and client guidance. [Open client components](client/) include onboarding, themes, glass effects, navigation, gestures, 16 languages and local validation. Skip onboarding to explore the theme demo without signing in. Server and network integration code remain private.
 
 For [bug reports](https://github.com/MineACEx/XeMCP/issues/new), include the Android and XeMCP versions and steps to reproduce. Read [security guidance](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md) before sharing logs.
 
 ## License
 
-The original documentation, announcements and AI skill in this repository are licensed under the **Apache License 2.0**. The same license will apply to future client components explicitly released under it.
+Original client components, documentation, announcements and the AI skill in this repository use the **Apache License 2.0**.
 
 This grant excludes the current APK and unpublished client and server code. Third-party materials retain their original licenses.
+
+### Contributors
+
+- [MineACEx](https://github.com/MineACEx)
+- OpenAI Codex & DeepSeek · AI-assisted development

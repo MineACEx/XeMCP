@@ -33,12 +33,17 @@
 
 ## 仓库范围
 
-这里提供签名安装包、[多语言首页公告](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新日志和 AI 使用指南。计划逐步开放能独立于服务器运行的客户端组件。当前仓库尚未包含应用或服务端源码，后续开放范围以仓库公告为准。
+这里提供签名安装包、[多语言首页公告](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新日志和 AI 使用指南。 [开源客户端组件](client/)包含引导动画、主题与材质、底部导航、页面手势、16 种语言和本地校验。示例无需登录，跳过引导即可体验主题页。服务端和联网功能未公开。
 
 [反馈问题](https://github.com/MineACEx/XeMCP/issues/new) 时请附 Android 版本、XeMCP 版本和复现步骤。提交前请先阅读[安全说明](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)。
 
 ## 开源协议
 
-本仓库中的原创文档、公告和 AI Skill 采用 **Apache License 2.0**。未来公开并明确标注采用本协议的客户端组件也适用同一协议。
+本仓库中的原创客户端组件、文档、公告及 AI Skill 采用 **Apache License 2.0**。
 
 当前发布的 APK、未公开的客户端和服务端代码不在本次授权范围内。第三方内容保留其原有许可。
+
+### Contributors
+
+- [MineACEx](https://github.com/MineACEx)
+- OpenAI Codex & DeepSeek · AI-assisted development
