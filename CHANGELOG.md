@@ -3,7 +3,7 @@
 ### 简体中文
 
 - 默认服务器切换为 IP 直连加速线路（HTTP/2 长连接、直连 IP 证书，省去中转跳数与慢 DNS，国内连接更稳更快）。
-- 液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅色文字；包含 R8/原生库混淆、资源混淆、Rust 危险命令拦截与签名校验等完整客户端防御。
+- 仅「退出登录」「注销账号」液态玻璃胶囊底色跟随卡片颜色，文字改为浅红；包含 R8/原生库混淆、资源混淆、Rust 危险命令拦截与签名校验等完整客户端防御。
 
 - 调整弹窗淡出与首页设备卡背景绘制，更新页底部按钮从首帧显示。
 
@@ -40,7 +40,7 @@
 ### English
 
 - Default server now uses direct IP acceleration (HTTP/2 keep-alive, valid IP TLS certificate, fewer relay hops for faster mainland connections).
-- Liquid-glass logout and delete-account capsule buttons now use a transparent tint and lighter text; client hardening includes R8/native/resource obfuscation, Rust command guards and APK signature verification.
+- Only the liquid-glass logout and delete-account capsule buttons now match the card background with light red text; client hardening includes R8/native/resource obfuscation, Rust command guards and APK signature verification.
 
 - Refined dialog dismissal and device card rendering. Update actions now appear from the first frame.
 

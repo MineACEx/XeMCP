@@ -4,7 +4,7 @@
   "locales": {
     "zh_CN": {
       "title": "XeMCP 直连加速与客户端加固",
-      "body": "默认服务器已切换为 IP 直连加速（HTTP/2 长连接、有效 IP 证书），省去中转隧道跳数与慢 DNS，国内连接更快更稳。\n\n液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。包内已包含 R8/资源/原生混淆、签名校验与 Rust 危险命令拦截。\n\n如需备用线路，可在「网络设置」中切换服务器地址。"
+      "body": "默认服务器已切换为 IP 直连加速（HTTP/2 长连接、有效 IP 证书），省去中转隧道跳数与慢 DNS，国内连接更快更稳。\n\n液态玻璃下仅「退出登录」「注销账号」胶囊底色跟随卡片、浅红文字。包内已包含 R8/资源/原生混淆、签名校验与 Rust 危险命令拦截。\n\n如需备用线路，可在「网络设置」中切换服务器地址。"
     },
     "zh_TW": {
       "title": "XeMCP 直連加速與用戶端加固",
@@ -12,7 +12,7 @@
     },
     "en": {
       "title": "Direct IP acceleration & hardening",
-      "body": "The default server now connects directly over IP with HTTP/2 keep-alive and a valid IP certificate, skipping relay tunnel hops and slow DNS for faster mainland connections.\n\nLiquid-glass logout and delete-account capsules now use a transparent tint with lighter red text. The package includes R8/resource/native obfuscation, signature verification and Rust command guards."
+      "body": "The default server now connects directly over IP with HTTP/2 keep-alive and a valid IP certificate, skipping relay tunnel hops and slow DNS for faster mainland connections.\n\nOnly the liquid-glass logout and delete-account capsules now match the card background with light red text. The package includes R8/resource/native obfuscation, signature verification and Rust command guards."
     },
     "ja": {
       "title": "XeMCP IP 直結高速化と防御強化",

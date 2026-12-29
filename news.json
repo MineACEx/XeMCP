@@ -5,7 +5,7 @@
     "tagKey": "update",
     "title": "XeMCP 1.0.0 直连加速更新",
     "summary": "默认线路切换为 IP 直连加速（HTTP/2 长连接、直连证书），退出与注销胶囊视觉优化，并包含完整安全防御。",
-    "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。",
+    "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为卡片同色底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。",
     "publishedAt": 1798587000,
     "pinned": true,
     "locales": {
@@ -13,7 +13,7 @@
         "tag": "更新",
         "title": "XeMCP 1.0.0 直连加速更新",
         "summary": "默认线路切换为 IP 直连加速（HTTP/2 长连接、直连证书），退出与注销胶囊视觉优化，并包含完整安全防御。",
-        "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为透明底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。"
+        "body": "本次更新内容：\n\n· 连接提速：默认线路改为直连 IP（HTTP/2 长连接、有效 IP TLS 证书），省去中转隧道跳数和慢 DNS，国内连接更快更稳。\n· 外观细节：液态玻璃下「退出登录」「注销账号」胶囊改为卡片同色底色、浅红文字。\n· 安全防御：包含 R8/原生库混淆、资源混淆、APK 签名校验与 Rust 危险命令拦截。\n\n如遇网络波动可在网络设置中切换服务器地址。"
       },
       "zh_TW": {
         "tag": "更新",
@@ -25,7 +25,7 @@
         "tag": "Update",
         "title": "XeMCP 1.0.0 Direct acceleration update",
         "summary": "Default server now uses direct IP with HTTP/2 keep-alive, plus lighter capsule styling and full client hardening.",
-        "body": "What's new:\n\n· Faster connection: default server now connects directly to the server IP over HTTP/2 with a valid IP TLS certificate, removing relay hops and slow DNS.\n· Visual polish: liquid-glass Log out and Delete account capsule buttons now have a transparent tint and lighter red text.\n· Hardening: R8/native/resource obfuscation, APK signature verification and Rust dangerous-command protection.\n\nYou can still switch server address in Network settings if needed."
+        "body": "What's new:\n\n· Faster connection: default server now connects directly to the server IP over HTTP/2 with a valid IP TLS certificate, removing relay hops and slow DNS.\n· Visual polish: liquid-glass Log out and Delete account capsule buttons now have a card-matching background and light red text.\n· Hardening: R8/native/resource obfuscation, APK signature verification and Rust dangerous-command protection.\n\nYou can still switch server address in Network settings if needed."
       },
       "ja": {
         "tag": "更新",
