@@ -5,7 +5,7 @@
 [![Release v1.0.0](docs/badges/release.svg)](https://github.com/MineACEx/XeMCP/releases/latest)
 [![Android 13+](docs/badges/android.svg)](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)
 [![MCP Streamable HTTP](docs/badges/mcp.svg)](https://github.com/MineACEx/XeMCP/blob/main/xemcp/SKILL.md)
-[![License Terms](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
+[![Apache License 2.0](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
 
 Ask your AI client about your Android phone’s battery, storage or device status. Review requests and manage access on the phone.
 
@@ -30,3 +30,9 @@ You can attach [SKILL.md](https://github.com/MineACEx/XeMCP/raw/refs/heads/main/
 This repository distributes signed builds, [localized announcements](https://github.com/MineACEx/XeMCP/blob/main/news.json), release notes and client guidance. We plan to publish selected client components that work independently of the server. No application or server source is published here yet. The scope will be announced here.
 
 For [bug reports](https://github.com/MineACEx/XeMCP/issues/new), include the Android and XeMCP versions and steps to reproduce. Read [security guidance](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md) before sharing logs.
+
+## License
+
+The original documentation, announcements and AI skill in this repository are licensed under the **Apache License 2.0**. The same license will apply to future client components explicitly released under it.
+
+This grant excludes the current APK and unpublished client and server code. Third-party materials retain their original licenses.

@@ -5,7 +5,7 @@
 [![Release v1.0.0](docs/badges/release.svg)](https://github.com/MineACEx/XeMCP/releases/latest)
 [![Android 13+](docs/badges/android.svg)](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)
 [![MCP Streamable HTTP](docs/badges/mcp.svg)](https://github.com/MineACEx/XeMCP/blob/main/xemcp/SKILL.md)
-[![License Terms](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
+[![Apache License 2.0](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
 
 用你熟悉的 AI 客户端查询 Android 手机的状态，并在手机上决定哪些操作可以执行。
 
@@ -36,3 +36,9 @@
 这里提供签名安装包、[多语言首页公告](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新日志和 AI 使用指南。计划逐步开放能独立于服务器运行的客户端组件。当前仓库尚未包含应用或服务端源码，后续开放范围以仓库公告为准。
 
 [反馈问题](https://github.com/MineACEx/XeMCP/issues/new) 时请附 Android 版本、XeMCP 版本和复现步骤。提交前请先阅读[安全说明](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)。
+
+## 开源协议
+
+本仓库中的原创文档、公告和 AI Skill 采用 **Apache License 2.0**。未来公开并明确标注采用本协议的客户端组件也适用同一协议。
+
+当前发布的 APK、未公开的客户端和服务端代码不在本次授权范围内。第三方内容保留其原有许可。

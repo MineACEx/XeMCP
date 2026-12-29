@@ -5,7 +5,7 @@
 [![Release v1.0.0](docs/badges/release.svg)](https://github.com/MineACEx/XeMCP/releases/latest)
 [![Android 13+](docs/badges/android.svg)](https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk)
 [![MCP Streamable HTTP](docs/badges/mcp.svg)](https://github.com/MineACEx/XeMCP/blob/main/xemcp/SKILL.md)
-[![License Terms](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
+[![Apache License 2.0](docs/badges/license.svg)](https://github.com/MineACEx/XeMCP/blob/main/LICENSE.md)
 
 AI クライアントで Android 端末のバッテリー残量や空き容量を確認し、操作の許可を端末側で管理できます。
 
@@ -30,3 +30,9 @@ AI クライアントで Android 端末のバッテリー残量や空き容量�
 現在は署名済み APK、[お知らせ](https://github.com/MineACEx/XeMCP/blob/main/news.json)、更新履歴、利用ガイドを配布しています。将来はサーバーに依存しないクライアント機能の一部を公開する予定です。現時点でアプリとサーバーのソースコードは公開していません。公開範囲はこのリポジトリでお知らせします。
 
 [不具合報告](https://github.com/MineACEx/XeMCP/issues/new)には Android と XeMCP のバージョン、再現手順を記載してください。[安全上の注意](https://github.com/MineACEx/XeMCP/blob/main/SECURITY.md)もご確認ください。
+
+## ライセンス
+
+このリポジトリ独自の文書、お知らせ、AI スキルには **Apache License 2.0** を適用します。今後、同ライセンスの適用を明示して公開するクライアントコンポーネントにも適用します。
+
+現在配布している APK と未公開のクライアントおよびサーバーのコードは対象外です。第三者の著作物にはそれぞれのライセンスが適用されます。
