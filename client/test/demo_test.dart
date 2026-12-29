@@ -1,3 +1,4 @@
+import 'package:xe_mcp/ui/update_page.dart';
 import 'package:xe_mcp/core/native_bridge.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:xe_mcp/main.dart' as demo;
@@ -28,5 +29,10 @@ void main() {
     expect(find.byType(LocalHome), findsOneWidget);
     expect(find.text('Test device'), findsOneWidget);
     expect(find.textContaining('82%'), findsOneWidget);
+    final title = updateText(tester.element(find.byType(LocalHome)), 4);
+    await tester.tap(find.text(title));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.byType(UpdatePage), findsOneWidget);
   });
 }
