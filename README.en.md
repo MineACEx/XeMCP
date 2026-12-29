@@ -9,7 +9,7 @@
 <p align="center"><strong>Check your Android phone’s status from an AI client. Approve actions on your phone.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>Download&nbsp;APK</strong></a> · <a href="CHANGELOG.md"><strong>Release&nbsp;notes</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip"><strong>Skill</strong></a> · <a href="client/"><strong>Source</strong></a>
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>Download&nbsp;APK</strong></a> · <a href="CHANGELOG.md"><strong>Release&nbsp;notes</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@23c25cdd07d34db34b7d8b9f1fca77b84fc21929/xemcp-skill.zip"><strong>Skill</strong></a> · <a href="client/"><strong>Source</strong></a>
 </p>
 
 <p align="center">

@@ -9,7 +9,7 @@
 <p align="center"><strong>AI で Android 端末の状態を確認し、操作はスマホで承認できます。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>APK</strong></a> · <a href="CHANGELOG.md"><strong>更新履歴</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip"><strong>スキル</strong></a> · <a href="client/"><strong>ソース</strong></a>
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>APK</strong></a> · <a href="CHANGELOG.md"><strong>更新履歴</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@23c25cdd07d34db34b7d8b9f1fca77b84fc21929/xemcp-skill.zip"><strong>スキル</strong></a> · <a href="client/"><strong>ソース</strong></a>
 </p>
 
 <p align="center">

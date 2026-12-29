@@ -9,7 +9,7 @@
 <p align="center"><strong>AI 查询手机状态，操作由你审批。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>下载 APK</strong></a> · <a href="CHANGELOG.md"><strong>更新日志</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@main/xemcp-skill.zip"><strong>下载 Skill</strong></a> · <a href="client/"><strong>源码</strong></a>
+  <a href="https://github.com/MineACEx/XeMCP/releases/latest/download/XeMCP-Release.apk"><strong>下载 APK</strong></a> · <a href="CHANGELOG.md"><strong>更新日志</strong></a> · <a href="https://cdn.jsdelivr.net/gh/MineACEx/XeMCP@23c25cdd07d34db34b7d8b9f1fca77b84fc21929/xemcp-skill.zip"><strong>下载 Skill</strong></a> · <a href="client/"><strong>源码</strong></a>
 </p>
 
 <p align="center">
