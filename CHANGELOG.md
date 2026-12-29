@@ -2,12 +2,20 @@
 
 ### 简体中文
 
+- 主题设置新增五档字体粗细，支持 16 种语言。
+- 优化胶囊按钮与卡片的平滑圆角。按住操作按钮拖动时，页面保持静止。
+- 补充修改系统设置权限声明，改进自启动设置入口。
+
 - 配对多个 AI 客户端，在手机上审批操作、搜索历史记录或解除配对。
 - 在 iOS 16 高斯模糊和 iOS 27 液态玻璃之间切换，实时预览材质。
 - 在 **设置 → 软件更新** 检查签名更新，离线时也能阅读本版日志。
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- Choose from five font weights across 16 languages in Theme settings.
+- Smoother button and card corners. Dragging a held action button keeps the page still.
+- Added the system settings permission declaration and improved access to auto-start settings.
 
 - Pair multiple AI clients, review requests on your phone, search approval history and revoke access.
 - Switch between iOS 16 Gaussian blur and iOS 27 Liquid Glass styles with a live preview.
