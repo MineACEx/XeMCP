@@ -3,7 +3,8 @@
 ### 简体中文
 
 - 支持 30 秒至 30 分钟的临时令牌，可与固定令牌并用。
-- 新增技能下载、版本检查和签名校验。GitHub 加速移至「设置 → 网络」。
+- 新增技能下载、版本检查和签名校验。GitHub 加速移至「设置 → 偏好 → 网络设置」。
+- 临时令牌倒计时移至生成按钮右侧，主题预览实时显示审批红点。
 - 优化更新按钮、版本显示和液态玻璃胶囊折射。
 
 - 登录与注册输入区采用 30 dp 平滑圆角，右上角仅保留图标本体。
@@ -21,7 +22,8 @@
 ### English
 
 - Temporary tokens last 30 seconds to 30 minutes and coexist with permanent tokens.
-- Added skill downloads, version checks and signature verification. GitHub acceleration is now under Settings → Network.
+- Added skill downloads, version checks and signature verification. GitHub acceleration is now under Settings → Preferences → Network settings.
+- The temporary token countdown now sits beside the action. Theme previews reflect the approval badge setting.
 - Improved update buttons, version labels and glass refraction on pill buttons.
 
 - Updated sign-in and registration with smooth 30 dp corners and a standalone logo.
