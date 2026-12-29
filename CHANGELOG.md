@@ -2,6 +2,9 @@
 
 ### 简体中文
 
+- 网络设置增加副标题，令牌操作根据有效期区分生成与替换，更新控制端空列表图标。
+- 首页按需加载卡片，减少标题栏重复刷新。
+
 - 支持 30 秒至 30 分钟的临时令牌，可与固定令牌并用。
 - 新增技能下载、版本检查和签名校验。GitHub 加速移至「设置 → 偏好 → 网络设置」。
 - 临时令牌倒计时移至生成按钮右侧，主题预览实时显示审批红点。
@@ -20,6 +23,9 @@
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- Added a network settings subtitle, distinct actions for new and existing tokens, and a new empty controller list icon.
+- Home cards now render on demand, with fewer header rebuilds while scrolling.
 
 - Temporary tokens last 30 seconds to 30 minutes and coexist with permanent tokens.
 - Added skill downloads, version checks and signature verification. GitHub acceleration is now under Settings → Preferences → Network settings.
