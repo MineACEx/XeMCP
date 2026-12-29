@@ -2,6 +2,8 @@
 
 ### 简体中文
 
+- 调整弹窗淡出与首页设备卡背景绘制，更新页底部按钮从首帧显示。
+
 - 新增服务更新公告，可关闭或选择本条不再提醒，支持 GitHub 加速。
 
 - 优化技能下载与软件更新页面进场，减少重复排版。
@@ -33,6 +35,8 @@
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- Refined dialog dismissal and device card rendering. Update actions now appear from the first frame.
 
 - Service notices support GitHub acceleration. Dismiss a notice for this session or mute it until the next one.
 
