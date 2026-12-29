@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "enabled": true,
+  "locales": {
+    "zh_CN": {
+      "title": "XeMCP 服务更新",
+      "body": "临时令牌现已支持 30 秒至 30 分钟的有效期，可与固定令牌同时使用。生成新的临时令牌不会影响固定令牌。\n\n新控制端首次连接时，需要在手机上确认。已授权的控制端可在列表中单独解除。\n\n技能包、软件更新和本公告均支持 GitHub 加速，可在「设置 → 网络设置」中切换。"
+    },
+    "zh_TW": {
+      "title": "XeMCP 服務更新",
+      "body": "臨時權杖有效期可設為 30 秒至 30 分鐘，可與固定權杖同時使用。\n\n新控制端首次連線須在手機確認，已授權的控制端可單獨解除。\n\n技能包、軟體更新與公告皆可在「設定 → 網路設定」啟用 GitHub 加速。"
+    },
+    "en": {
+      "title": "XeMCP service updates",
+      "body": "Temporary tokens last from 30 seconds to 30 minutes. Creating one leaves your permanent token active.\n\nApprove a new controller on your phone the first time it connects. You can revoke controllers individually.\n\nGitHub acceleration now covers skill downloads, app updates and announcements. Manage it in Settings → Network settings."
+    },
+    "ja": {
+      "title": "XeMCP サービス更新",
+      "body": "一時トークンは 30 秒から 30 分まで設定でき、固定トークンと併用できます。\n\n新しいコントローラの初回接続はスマートフォンで承認します。承認は個別に取り消せます。\n\n設定のネットワーク設定からスキル、更新、お知らせの GitHub 高速化を切り替えられます。"
+    }
+  }
+}

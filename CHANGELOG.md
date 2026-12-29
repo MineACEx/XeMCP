@@ -2,6 +2,12 @@
 
 ### 简体中文
 
+- 新增服务更新公告，可关闭或选择本条不再提醒，支持 GitHub 加速。
+
+- 优化技能下载与软件更新页面进场，减少重复排版。
+- 主题预览支持 8 张背景并记住选择，新增三档玻璃质量及 TAB 饱和度。
+- 补齐沙箱命令审批偏好，优化弹窗选择和搜索动画，调整图标打包方式。
+
 - 我的设备默认隐藏设备 ID，长按 3 秒查看，轻点或切至后台重新隐藏。卡片说明与小标题对齐。
 
 - 提前解码主题预览图，减少首次进入主题设置时的卡顿，保留原有清晰度和动画。
@@ -27,6 +33,12 @@
 - 用户设置隐藏已绑定的邮箱地址。轻点用户名下方的「更换邮箱」即可修改。
 
 ### English
+
+- Service notices support GitHub acceleration. Dismiss a notice for this session or mute it until the next one.
+
+- Improved opening transitions for skill downloads and software updates and reduced repeated layout work.
+- Theme previews remember your choice of eight photos. Added three glass quality levels and tab bar saturation.
+- Added sandbox command preferences, refined policy selection and search animations, and updated icon packaging.
 
 - My Device now masks the device ID. Hold for 3 seconds to reveal it, then tap or leave the app to hide it. Card notes align with section headings.
 
