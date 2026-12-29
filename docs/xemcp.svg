@@ -1,52 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="XeMCP">
   <title>XeMCP</title>
   <defs>
-    <linearGradient id="night" x2="1" y2=".42">
-      <stop stop-color="#071529"/><stop offset=".56" stop-color="#101b39"/><stop offset="1" stop-color="#191535"/>
+    <linearGradient id="night" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#103776"/><stop offset=".46" stop-color="#0b1738"/><stop offset="1" stop-color="#241550"/>
     </linearGradient>
+    <radialGradient id="sky">
+      <stop stop-color="#c2faff"/><stop offset=".18" stop-color="#5dd6ff"/>
+      <stop offset=".52" stop-color="#2177ff" stop-opacity=".83"/><stop offset="1" stop-color="#115ee6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris">
+      <stop stop-color="#f3ddff"/><stop offset=".18" stop-color="#c79dff"/>
+      <stop offset=".52" stop-color="#8850ff" stop-opacity=".8"/><stop offset="1" stop-color="#4c32f8" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="ink" x2=".9" y2="1">
       <stop stop-color="#63e6ff"/><stop offset="1" stop-color="#997aff"/>
-    </linearGradient>
-    <linearGradient id="light">
-      <stop stop-color="#47ccff"/><stop offset=".35" stop-color="#5486ef" stop-opacity=".22"/>
-      <stop offset=".57" stop-color="#647cf6" stop-opacity=".14"/><stop offset="1" stop-color="#be8aff"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="310" rx="36"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="310" fill="url(#night)"/>
-    <g fill="none" stroke="url(#light)" stroke-width="1.25" opacity=".61">
-    <path d="M-20 90.0 C220 390.0 350 214.0 593 220.0 S995 -105.0 1220 155.0"/>
-    <path d="M-20 95.2 C220 379.7 350 217.1 593 223.3 S995 -94.5 1220 159.5"/>
-    <path d="M-20 100.3 C220 369.3 350 220.2 593 226.6 S995 -84.0 1220 164.0"/>
-    <path d="M-20 105.5 C220 359.0 350 223.3 593 229.8 S995 -73.4 1220 168.4"/>
-    <path d="M-20 110.7 C220 348.6 350 226.4 593 233.1 S995 -62.9 1220 172.9"/>
-    <path d="M-20 115.9 C220 338.3 350 229.5 593 236.4 S995 -52.4 1220 177.4"/>
-    <path d="M-20 121.0 C220 327.9 350 232.6 593 239.7 S995 -41.9 1220 181.9"/>
-    <path d="M-20 126.2 C220 317.6 350 235.7 593 242.9 S995 -31.4 1220 186.4"/>
-    <path d="M-20 131.4 C220 307.2 350 238.8 593 246.2 S995 -20.9 1220 190.9"/>
-    <path d="M-20 136.6 C220 296.9 350 241.9 593 249.5 S995 -10.3 1220 195.3"/>
-    <path d="M-20 141.7 C220 286.6 350 245.0 593 252.8 S995 0.2 1220 199.8"/>
-    <path d="M-20 146.9 C220 276.2 350 248.1 593 256.0 S995 10.7 1220 204.3"/>
-    <path d="M-20 152.1 C220 265.9 350 251.2 593 259.3 S995 21.2 1220 208.8"/>
-    <path d="M-20 157.2 C220 255.5 350 254.3 593 262.6 S995 31.7 1220 213.3"/>
-    <path d="M-20 162.4 C220 245.2 350 257.4 593 265.9 S995 42.2 1220 217.8"/>
-    <path d="M-20 167.6 C220 234.8 350 260.6 593 269.1 S995 52.8 1220 222.2"/>
-    <path d="M-20 172.8 C220 224.5 350 263.7 593 272.4 S995 63.3 1220 226.7"/>
-    <path d="M-20 177.9 C220 214.1 350 266.8 593 275.7 S995 73.8 1220 231.2"/>
-    <path d="M-20 183.1 C220 203.8 350 269.9 593 279.0 S995 84.3 1220 235.7"/>
-    <path d="M-20 188.3 C220 193.4 350 273.0 593 282.2 S995 94.8 1220 240.2"/>
-    <path d="M-20 193.4 C220 183.1 350 276.1 593 285.5 S995 105.3 1220 244.7"/>
-    <path d="M-20 198.6 C220 172.8 350 279.2 593 288.8 S995 115.9 1220 249.1"/>
-    <path d="M-20 203.8 C220 162.4 350 282.3 593 292.1 S995 126.4 1220 253.6"/>
-    <path d="M-20 209.0 C220 152.1 350 285.4 593 295.3 S995 136.9 1220 258.1"/>
-    <path d="M-20 214.1 C220 141.7 350 288.5 593 298.6 S995 147.4 1220 262.6"/>
-    <path d="M-20 219.3 C220 131.4 350 291.6 593 301.9 S995 157.9 1220 267.1"/>
-    <path d="M-20 224.5 C220 121.0 350 294.7 593 305.2 S995 168.4 1220 271.6"/>
-    <path d="M-20 229.7 C220 110.7 350 297.8 593 308.4 S995 179.0 1220 276.0"/>
-    <path d="M-20 234.8 C220 100.3 350 300.9 593 311.7 S995 189.5 1220 280.5"/>
-    <path d="M-20 240.0 C220 90.0 350 304.0 593 315.0 S995 200.0 1220 285.0"/>
-    </g>
+    <ellipse cx="64" cy="354" rx="490" ry="244" transform="rotate(-21 64 354)" fill="url(#sky)"/>
+    <ellipse cx="1122" cy="-52" rx="468" ry="261" transform="rotate(-24 1122 -52)" fill="url(#iris)"/>
+    <ellipse cx="1090" cy="440" rx="570" ry="186" transform="rotate(-12 1090 440)" fill="url(#sky)" opacity=".48"/>
     <g transform="translate(412 150) scale(.37) translate(-400 -400)" fill="url(#ink)">
       <path d="M400 242A158 158 0 1 0 558 400H506A106 106 0 1 1 400 294Z M444 248H552V356H506V326L461 371L429 339L474 294H444Z"/>
     </g>
