@@ -42,3 +42,7 @@ AI クライアントで Android 端末のバッテリー残量や空き容量�
 - [MineACEx](https://github.com/MineACEx)
 - [ChatGPT](https://chatgpt.com/) · AI-assisted development
 - [DeepSeek](https://www.deepseek.com/) · AI-assisted development
+
+### テスター
+
+- **Muse** · Meta AI

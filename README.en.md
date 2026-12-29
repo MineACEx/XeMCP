@@ -42,3 +42,7 @@ This grant excludes the current APK and unpublished client and server code. Thir
 - [MineACEx](https://github.com/MineACEx)
 - [ChatGPT](https://chatgpt.com/) · AI-assisted development
 - [DeepSeek](https://www.deepseek.com/) · AI-assisted development
+
+### Tester
+
+- **Muse** · Meta AI

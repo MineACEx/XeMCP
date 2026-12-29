@@ -48,3 +48,7 @@
 - [MineACEx](https://github.com/MineACEx)
 - [ChatGPT](https://chatgpt.com/) · AI-assisted development
 - [DeepSeek](https://www.deepseek.com/) · AI-assisted development
+
+### 测试者
+
+- **Muse** · Meta AI
