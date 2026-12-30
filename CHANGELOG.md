@@ -2,6 +2,7 @@
 
 ### 简体中文
 
+- 邮箱验证码邮件升级为精美 HTML 卡片样式（保留纯文本兼容），并增加单设备每日验证码发送次数上限保护。
 - 支持接收管理员后台弹窗通知（设备长连接实时送达 + 轮询兜底）；iOS 16 与 iOS 27 主题分别使用各自的经典模糊与液态玻璃 Modal 弹窗，被管理员封号或强制下线时会弹窗提示并自动退回登录页。
 - 默认服务器切换为 IP 直连加速线路（HTTP/2 长连接、直连 IP 证书，省去中转跳数与慢 DNS，国内连接更稳更快）。
 - 仅「退出登录」「注销账号」液态玻璃胶囊底色跟随卡片颜色，文字改为浅红；包含 R8/原生库混淆、资源混淆、Rust 危险命令拦截与签名校验等完整客户端防御。
@@ -40,6 +41,7 @@
 
 ### English
 
+- Verification emails now use a clean HTML card layout (with plain-text fallback) and per-device daily send limits.
 - Added admin popup notifications from the web console (instant push over the device connection plus polling fallback). Popups use the classic Cupertino dialog on iOS 16 and the liquid-glass dialog on iOS 27; bans and forced sign-outs show a popup and return to the login screen.
 - Default server now uses direct IP acceleration (HTTP/2 keep-alive, valid IP TLS certificate, fewer relay hops for faster mainland connections).
 - Only the liquid-glass logout and delete-account capsule buttons now match the card background with light red text; client hardening includes R8/native/resource obfuscation, Rust command guards and APK signature verification.
